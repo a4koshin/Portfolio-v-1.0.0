@@ -3,7 +3,6 @@ import  Link  from "next/link";
 import Image from "next/image";
 
 
-
 const ProjectCard = ({ project }) => {
   return (
     <div className="group bg-white border border-gray-200 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
@@ -18,6 +17,7 @@ const ProjectCard = ({ project }) => {
           <Image
             src={project.img}
             alt={project.name}
+           fill
             className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
           />
           <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300" />
