@@ -40,8 +40,20 @@ export const techStack = [
   { id: 11, name: "SQL Server", icon: SiPostgresql },
 ];
 
+
+
+// Project interface
+export interface Project {
+  id: number;
+  name: string;
+  img: any;
+  description: string;
+  link?: string;
+  icons: React.ComponentType[];
+}
+
 // Project Stack
-export const projectStack = [
+export const projectStack: Project[] = [
   {
     id: 0,
     name: "Caalami Group",
@@ -73,7 +85,7 @@ export const projectStack = [
     img: giovanco,
     description:
       "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
-    // link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
+    link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
     icons: [
       SiFigma,
       RiReactjsLine,
@@ -89,6 +101,8 @@ export const projectStack = [
     img: taskmanagement,
     description:
       "A task management web application that helps users organize, prioritize, and track their tasks efficiently.",
+
+    link: "#", 
     icons: [
       SiFigma,
       RiReactjsLine,

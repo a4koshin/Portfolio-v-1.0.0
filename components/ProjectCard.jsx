@@ -1,18 +1,21 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import  Link  from "next/link";
+import Image from "next/image";
+
+
 
 const ProjectCard = ({ project }) => {
   return (
     <div className="group bg-white border border-gray-200 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
       {/* Project Image with Overlay Effect */}
       <Link
-        to={project.link}
+        href={project.link}
         target="_blank"
         rel="noopener noreferrer"
         className="block relative overflow-hidden rounded-lg"
       >
         <div className="relative rounded-lg overflow-hidden border border-gray-50 bg-gray-100">
-          <img
+          <Image
             src={project.img}
             alt={project.name}
             className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
