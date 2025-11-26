@@ -12,10 +12,10 @@ import { BiLogoSpringBoot } from "react-icons/bi";
 import { SiPython, SiMysql } from "react-icons/si";
 
 // Project images
-import caalamiWeb from "../assets/caalamiWeb.jpg";
-import furniture from "../assets/furniture.jpg";
-import taskmanagement from "../assets/taskmanagement.png";
-import giovanco from "../assets/Giovanco.png";
+import caalamiWeb from "@/assets/caalamiWeb.jpg";
+import furniture from "@/assets/furniture.jpg";
+import taskmanagement from "@/assets/taskmanagement.png";
+import giovanco from "@/assets/Giovanco.png";
 
 // Navigation
 export const navigation = [
