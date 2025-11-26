@@ -1,9 +1,9 @@
 'use client'
 import React, { useState, useEffect, useRef } from "react";
-import { NavLink, Link } from "react-router-dom";
-import { navigation } from "../constant/data";
-import logo from "../assets/logo.svg";
+import  Link from "next/link";
+import { navigation } from "@/constant/data";
 import { HiOutlineMenuAlt4, HiOutlineMinus } from "react-icons/hi";
+import Image from "next/image";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,11 +33,11 @@ const Navbar = () => {
     <nav className="fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto  backdrop-blur-md border border-gray-200 rounded-full z-50 px-6 py-1">
       <div className="flex items-center justify-between w-full gap-8">
         <Link
-          to={"/"}
+          href={"/"}
           onClick={() => setIsOpen(false)}
           className="flex items-center relative"
         >
-          <img src={logo} alt="Logo" className="w-9 h-9 " />
+          <Image src= "/logo.png" alt="Logo" width={80}height={80} className="w-9 h-9 " />
         </Link>
         <button className="relative z-50" onClick={toggleMenuHandler}>
           {isOpen ? (
@@ -55,9 +55,9 @@ const Navbar = () => {
           onClick={(e) => e.stopPropagation()}
         >
           {navigation.map((item) => (
-            <NavLink
+            <Link
               key={item.id}
-              to={item.href}
+              href={item.href}
               onClick={() => setIsOpen(false)}
               className={({ isActive }) =>
                 isActive
@@ -66,7 +66,7 @@ const Navbar = () => {
               }
             >
               {item.name}
-            </NavLink>
+            </Link>
           ))}
         </div>
       )}
