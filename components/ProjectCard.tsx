@@ -1,9 +1,20 @@
 import React from "react";
-import  Link  from "next/link";
+import Link from "next/link";
 import Image from "next/image";
 
+interface Project {
+  name: string;
+  description: string;
+  link: string;
+  img: string;
+  icons: React.ComponentType<React.SVGProps<SVGSVGElement>>[];
+}
 
-const ProjectCard = ({ project }) => {
+interface ProjectCardProps {
+  project: Project;
+}
+
+const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
     <div className="group bg-white border border-gray-200 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
       {/* Project Image with Overlay Effect */}
@@ -17,7 +28,7 @@ const ProjectCard = ({ project }) => {
           <Image
             src={project.img}
             alt={project.name}
-           fill
+            fill
             className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
           />
           <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300" />
@@ -38,9 +49,9 @@ const ProjectCard = ({ project }) => {
       <div className="mt-6 pt-4 border-t border-gray-100">
         <div className="flex justify-center gap-5">
           {project.icons.map((Icon, index) => (
-            <Icon 
-              key={index} 
-              className="w-7 h-7 text-gray-700 hover:text-blue-600 transition-colors duration-200 hover:scale-110" 
+            <Icon
+              key={index}
+              className="w-7 h-7 text-gray-700 hover:text-blue-600 transition-colors duration-200 hover:scale-110"
             />
           ))}
         </div>
