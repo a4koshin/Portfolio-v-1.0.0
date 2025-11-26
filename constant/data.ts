@@ -12,10 +12,10 @@ import { BiLogoSpringBoot } from "react-icons/bi";
 import { SiPython, SiMysql } from "react-icons/si";
 
 // Project images
-import caalamiWeb from "@/assets/caalamiWeb.jpg";
-import furniture from "@/assets/furniture.jpg";
-import taskmanagement from "@/assets/taskmanagement.png";
-import giovanco from "@/assets/Giovanco.png";
+import caalamiWeb from "/caalamiWeb.jpg";
+import furniture from "/furniture.jpg";
+import taskmanagement from "/taskmanagement.png";
+import giovanco from "/Giovanco.png";
 
 // Navigation
 export const navigation = [
@@ -57,7 +57,7 @@ export const projectStack: Project[] = [
   {
     id: 0,
     name: "Caalami Group",
-    img: caalamiWeb,
+    img: "/caalamiWeb.jpg",
     description:
       "A comprehensive web application for managing and showcasing the activities of Caalami Group.",
     link: "https://caalamigroup.com/",
@@ -66,7 +66,7 @@ export const projectStack: Project[] = [
   {
     id: 1,
     name: "Furniture E-commerce",
-    img: furniture,
+    img: "/furniture.jpg",
     description:
       "A modern and responsive e-commerce website design for a furniture store, focusing on user experience and visual appeal.",
     link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
@@ -82,7 +82,7 @@ export const projectStack: Project[] = [
   {
     id: 3,
     name: "Giovanco E-commerce",
-    img: giovanco,
+    img: "/Giovanco.png",
     description:
       "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
     link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
@@ -98,11 +98,10 @@ export const projectStack: Project[] = [
   {
     id: 2,
     name: "Task Management Web-App",
-    img: taskmanagement,
+    img: "/taskmanagement.png",
     description:
       "A task management web application that helps users organize, prioritize, and track their tasks efficiently.",
-
-    link: "#", 
+    link: "#",
     icons: [
       SiFigma,
       RiReactjsLine,
@@ -113,3 +112,4 @@ export const projectStack: Project[] = [
     ],
   },
 ];
+
