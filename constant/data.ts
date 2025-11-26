@@ -43,21 +43,23 @@ export const techStack = [
 
 
 // Project interface
+
 export interface Project {
   id: number;
   name: string;
-  img: any;
+  img: any; // imported image
   description: string;
   link?: string;
   icons: React.ComponentType[];
 }
+
 
 // Project Stack
 export const projectStack: Project[] = [
   {
     id: 0,
     name: "Caalami Group",
-    img: "/caalamiWeb.jpg",
+    img: "/caalamiWeb.jpg", // directly from public folder
     description:
       "A comprehensive web application for managing and showcasing the activities of Caalami Group.",
     link: "https://caalamigroup.com/",
@@ -69,22 +71,6 @@ export const projectStack: Project[] = [
     img: "/furniture.jpg",
     description:
       "A modern and responsive e-commerce website design for a furniture store, focusing on user experience and visual appeal.",
-    link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
-    icons: [
-      SiFigma,
-      RiReactjsLine,
-      RiTailwindCssFill,
-      RiNodejsLine,
-      SiMongodb,
-      SiExpress,
-    ],
-  },
-  {
-    id: 3,
-    name: "Giovanco E-commerce",
-    img: "/Giovanco.png",
-    description:
-      "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
     link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
     icons: [
       SiFigma,
@@ -111,5 +97,20 @@ export const projectStack: Project[] = [
       SiExpress,
     ],
   },
+  {
+    id: 3,
+    name: "Giovanco E-commerce",
+    img: "/Giovanco.png",
+    description:
+      "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
+    link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
+    icons: [
+      SiFigma,
+      RiReactjsLine,
+      RiTailwindCssFill,
+      RiNodejsLine,
+      SiMongodb,
+      SiExpress,
+    ],
+  },
 ];
-
