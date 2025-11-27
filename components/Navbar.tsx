@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
   }, [isOpen]);
 
   return (
-    <nav className="fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto backdrop-blur-md border border-gray-200 rounded-full z-50 px-6 py-1">
+    <nav className="fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto  backdrop-blur-md border border-gray-200 rounded-full z-50 px-6 py-1">
       <div className="flex items-center justify-between w-full gap-8">
         <Link
           href="/"
@@ -60,7 +60,7 @@ const Navbar: React.FC = () => {
       {isOpen && (
         <div
           ref={menuRef}
-          className="absolute top-12 right-0 mt-4 w-40 h-auto py-2 bg-white backdrop-blur-md p-4 flex flex-col items-center space-y-4 shadow-lg z-40 rounded-2xl border border-white/30"
+          className="absolute top-10  right-[-8px] mt-4 w-40 h-auto py-2 bg-white backdrop-blur-md p-4 flex flex-col items-center  shadow-lg z-40 rounded-2xl border border-white/30"
           onClick={(e) => e.stopPropagation()}
         >
           {navigation.map((item) => {
@@ -70,7 +70,7 @@ const Navbar: React.FC = () => {
                 key={item.id}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className={`text-md font-medium px-6 py-2 rounded-md ${
+                className={`text-md font-medium px-10 py-2 rounded-md ${
                   isActive
                     ? "bg-blue-500 text-white"
                     : "text-gray-600 hover:text-blue-500"
