@@ -129,7 +129,7 @@ const Contact = () => {
             </label>
             <textarea
               id="message"
-              rows={5}
+              rows={10}
               placeholder="Tell me about your project, timeline, and any specific requirements..."
               value={message}
               onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) =>
