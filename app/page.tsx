@@ -46,7 +46,7 @@ export default function Home() {
             <Image
               src="/me2.png"
               width={680}
-              height={180}
+              height={680}
               alt="me"
               className="`w-[30rem]` `h-[30rem]` `md:w-[40rem]` `md:h-[40rem]` "
             />
