@@ -53,13 +53,16 @@ export default function Home() {
               priority
             />
           </div>
-          <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-8 backdrop-blur-xl border border-gray-300/60 rounded-3xl p-8 shadow-2xl shadow-blue-400/10 hover:shadow-blue-400/20 transition-all duration-500 bg-gradient-to-br from-white/20 to-blue-50/30 hover:from-white/30 hover:to-blue-50/40 hover:-translate-y-1 hover:scale-105 group  ">
-            {/* Animated background elements */}
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-blue-400/10 to-blue-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+          <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-8 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group">
+            {/* Enhanced animated background elements */}
+            <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
+
+            {/* Subtle border glow effect */}
+            <div className="absolute inset-0 rounded-3xl border border-[#007bff]/0 group-hover:border-[#007bff]/10 transition-all duration-500" />
 
             <div className="relative z-10">
               <p className="text-lg md:text-xl text-gray-800 font-medium leading-relaxed tracking-wide text-center md:text-left">
-                <span className="bg-[#007bff] bg-clip-text text-transparent font-semibold">
+                <span className="bg-gradient-to-r from-[#007bff] to-blue-600 bg-clip-text text-transparent font-semibold">
                   Full-Stack Developer & UI/UX Designer
                 </span>{" "}
                 <br className="hidden md:block" />
@@ -69,14 +72,17 @@ export default function Home() {
                 </span>
               </p>
 
-              {/* Animated underline */}
-              <div className="mt-4 w-0 group-hover:w-16 h-0.5 bg-[#007bff] transition-all duration-500 rounded-full mx-auto md:mx-0" />
+              {/* Enhanced animated underline */}
+              <div className="mt-4 w-0 group-hover:w-16 h-0.5 bg-gradient-to-r from-[#007bff] to-blue-400 transition-all duration-500 rounded-full mx-auto md:mx-0 shadow-sm shadow-blue-500/20" />
             </div>
           </div>
 
-          <div className="w-full max-w-md md:absolute md:top-96 md:-right-8 backdrop-blur-xl border border-gray-300/60  rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-400/10 hover:shadow-blue-400/20 transition-all duration-500 bg-gradient-to-br from-white/20 to-blue-50/30 hover:from-white/30 hover:to-blue-50/40 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0">
-            {/* Animated background elements */}
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-blue-400/10 to-blue-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+          <div className="w-full max-w-md md:absolute md:top-96 md:-right-8 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0">
+            {/* Enhanced animated background elements */}
+            <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
+
+            {/* Subtle border glow effect */}
+            <div className="absolute inset-0 rounded-3xl border border-[#007bff]/0 group-hover:border-[#007bff]/10 transition-all duration-500" />
 
             <div className="relative z-10">
               <span className="text-sm md:text-base text-gray-700 font-medium tracking-wide text-center md:text-left block mb-4">
@@ -86,7 +92,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center md:justify-start">
                 <Link
                   href="/projects"
-                  className="px-6 py-3 bg-gradient-to-r from-[#007bff] to-blue-600 text-white rounded-xl shadow-lg hover:shadow-#007bff/25 hover:from-blue-600 hover:to-blue-700 transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-105 font-medium text-sm md:text-base text-center group/btn relative overflow-hidden"
+                  className="px-6 py-3 bg-gradient-to-r from-[#007bff] to-blue-600 text-white rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:from-blue-600 hover:to-blue-700 transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-105 font-medium text-sm md:text-base text-center group/btn relative overflow-hidden"
                 >
                   <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-white/0 opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300" />
                   View My Work
@@ -94,15 +100,15 @@ export default function Home() {
 
                 <Link
                   href="/contact"
-                  className="px-6 py-3 border-2 border-#007bff/80 text-blue-600 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:bg-blue-100 hover:text-blue-600 transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-105 font-medium text-sm md:text-base text-center group/btn relative overflow-hidden backdrop-blur-sm"
+                  className="px-6 py-3 border-2 border-[#007bff] text-[#007bff] rounded-xl shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 hover:bg-blue-100 hover:text-blue-500 transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-105 font-medium text-sm md:text-base text-center group/btn relative overflow-hidden"
                 >
-                  <div className="absolute inset-0 bg-#007bff opacity-0 transition-all duration-300 -z-10" />
+                  {/* <div className="absolute inset-0 bg-[#007bff] opacity-0 group-hover:opacity-100 transition-all duration-300 -z-10" /> */}
                   <span className="relative z-10">Contact Me</span>
                 </Link>
               </div>
 
-              {/* Animated underline */}
-              <div className="mt-4 w-0 group-hover:w-20 h-0.5 bg-[#007bff] transition-all duration-500 rounded-full mx-auto md:mx-0" />
+              {/* Enhanced animated underline */}
+              <div className="mt-4 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-[#007bff] to-blue-400 transition-all duration-500 rounded-full mx-auto md:mx-0 shadow-sm shadow-blue-500/20" />
             </div>
           </div>
         </div>
@@ -113,7 +119,7 @@ export default function Home() {
             {/* Professional Header */}
             <div className="text-center mb-16">
               <div className="flex justify-center items-center mb-6">
-                <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
+                <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100 shadow-sm">
                   <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
                   <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
                     Technologies
@@ -121,6 +127,13 @@ export default function Home() {
                   <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
                 </div>
               </div>
+
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                My Tech Stack
+              </h2>
+              <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+                Tools and technologies I use to bring ideas to life
+              </p>
             </div>
 
             {/* Enhanced Tech Grid */}
@@ -133,11 +146,11 @@ export default function Home() {
                     className="group relative flex flex-col items-center transition-all duration-300 hover:-translate-y-2"
                   >
                     {/* Background Glow on Hover */}
-                    <div className="absolute inset-0 bg-[#007bff] rounded-xl opacity-0 group-hover:opacity-5 blur-md transition-opacity duration-300 -z-10"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-[#007bff]/10 to-blue-400/5 rounded-xl opacity-0 group-hover:opacity-100 blur-lg transition-all duration-300 -z-10"></div>
 
                     {/* Tech Icon Card */}
-                    <div className="w-18 h-18 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:shadow-blue-500/10 hover:border-[#007bff]/30 transition-all duration-300 flex items-center justify-center p-4 mb-3 group-hover:scale-110">
-                      <Icon className="w-9 h-9 text-gray-500 group-hover:text-[#007bff] transition-colors duration-300" />
+                    <div className="w-16 h-16 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:shadow-blue-500/20 hover:border-[#007bff]/40 transition-all duration-300 flex items-center justify-center p-3 mb-3 group-hover:scale-110">
+                      <Icon className="w-8 h-8 text-gray-500 group-hover:text-[#007bff] transition-colors duration-300" />
                     </div>
 
                     {/* Tech Name */}
@@ -146,7 +159,7 @@ export default function Home() {
                     </span>
 
                     {/* Subtle Hover Indicator */}
-                    <div className="absolute -bottom-2 w-6 h-0.5 bg-[#007bff] rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-50"></div>
+                    <div className="absolute -bottom-2 w-6 h-0.5 bg-gradient-to-r from-[#007bff] to-blue-400 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-50"></div>
                   </div>
                 );
               })}
