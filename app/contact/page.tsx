@@ -49,8 +49,8 @@ const Contact = () => {
   return (
     <div className="mx-auto max-w-4xl px-4 py-16">
       {/* Enhanced Header Section */}
-      <div className="text-start mb-16">
-        <div className="flex justify-start items-start mb-6">
+      <div className="text-center mb-16">
+        <div className="flex justify-center items-center mb-6">
           <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
             <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
             <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
@@ -63,15 +63,15 @@ const Contact = () => {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           Let's Start a Conversation
         </h1>
-        <p className="text-gray-600 text-lg leading-relaxed">
+        <p className="text-gray-600 text-lg mx-auto max-w-xl leading-relaxed">
           I'm always excited to take on new challenges and collaborate on
           innovative projects. Reach out via WhatsApp—let's create something
           amazing together!
         </p>
       </div>
 
-      {/* Form Section - Removed grid layout to fix the structure */}
-      <div>
+      {/* Form Section -*/}
+      <div className="flex justify-center items-center">
         <form onSubmit={handleMessage} className="space-y-6 max-w-2xl">
           {error && (
             <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg">
