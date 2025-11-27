@@ -148,12 +148,12 @@ export default function Home() {
           <div className="mt-12 flex flex-col md:flex-row md:space-x-10 justify-around items-start gap-12">
             {/* Left image */}
             <div className="self-center">
-              <img
+              <Image
                 src="/kooshin.png"
-                width={80}
-                height={80}
-                alt="kooshin"
-                className="w-80 h-auto md:w-[30rem] rounded-3xl mx-auto mb-6 md:mb-0"
+                width={800} // <-- real width of your actual image
+                height={800} // <-- real height
+                alt="Kooshin"
+                className="w-80 md:w-[30rem] rounded-3xl mx-auto mb-6 md:mb-0 hover:scale-105 transition-all hover:rotate-[2deg]"
               />
             </div>
 
