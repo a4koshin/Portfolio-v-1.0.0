@@ -48,7 +48,9 @@ export default function Home() {
               width={680}
               height={680}
               alt="me"
-              className="`w-[30rem]` `h-[30rem]` `md:w-[40rem]` `md:h-[40rem]` "
+              className="w-[30rem] h-auto md:w-[40rem] md:h-auto"
+              loading="eager"
+              priority
             />
           </div>
           <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-8 backdrop-blur-xl border border-gray-300/60 rounded-3xl p-8 shadow-2xl shadow-blue-400/10 hover:shadow-blue-400/20 transition-all duration-500 bg-gradient-to-br from-white/20 to-blue-50/30 hover:from-white/30 hover:to-blue-50/40 hover:-translate-y-1 hover:scale-105 group  ">
