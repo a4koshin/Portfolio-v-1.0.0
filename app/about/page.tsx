@@ -140,7 +140,7 @@ const AboutPage = () => {
           <div className="relative group">
             <div className="absolute -inset-4 bg-gradient-to-r from-[#007bff] to-blue-600 rounded-2xl opacity-10 blur-xl group-hover:opacity-20 transition-opacity duration-500"></div>
             <Image
-              src="/kooshin.jpeg"
+              src="/Kooshin.jpeg"
               width={800}
               height={800}
               alt="Developer"
