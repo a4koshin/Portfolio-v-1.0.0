@@ -47,7 +47,7 @@ export interface Project {
   name: string;
   img: string; // imported image
   description: string;
-  link?: string;
+  link: string;
   icons: React.ComponentType[];
 }
 
