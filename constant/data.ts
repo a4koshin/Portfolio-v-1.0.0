@@ -40,19 +40,16 @@ export const techStack = [
   { id: 11, name: "SQL Server", icon: SiPostgresql },
 ];
 
-
-
 // Project interface
 
 export interface Project {
   id: number;
   name: string;
-  img: any; // imported image
+  img: string; // imported image
   description: string;
   link?: string;
   icons: React.ComponentType[];
 }
-
 
 // Project Stack
 export const projectStack: Project[] = [
