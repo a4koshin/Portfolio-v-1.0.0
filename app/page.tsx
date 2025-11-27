@@ -179,103 +179,98 @@ export default function Home() {
               </p>
             </div>
           </div>
-        </div>
-      </div>
-      {/* Some projects */}
-      <div className="mb-36">
-        <div className="mx-auto max-w-7xl px-4">
-          {/* <h3 className="font-medium text-center mb-12 text-[#007bff]">
-            Projects
-          </h3> */}
-          <div className="inline-flex items-center space-x-2 text-[#007bff] uppercase tracking-wider text-sm mb-2">
-            <div className="w-1 h-1 bg-[#007bff] rounded-full"></div>
-            <span>Projects</span>
-            <div className="w-1 h-1 bg-[#007bff] rounded-full"></div>
-          </div>
+          {/* Some projects */}
+          <div className="mb-36 mt-32">
+            <div className="inline-flex items-center space-x-2 text-[#007bff] uppercase tracking-wider text-sm mb-2">
+              <div className="w-1 h-1 bg-[#007bff] rounded-full"></div>
+              <span>Projects</span>
+              <div className="w-1 h-1 bg-[#007bff] rounded-full"></div>
+            </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 justify-items-center">
-            {projectStack.map((project) => (
-              <ProjectCard key={project.id} project={project} />
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Contact section */}
-      <div className="mb-16 bg-gradient-to-br from-[#007bff] to-blue-600 px-4 py-16 sm:px-6 lg:px-8 rounded-2xl mx-4">
-        <div className="mx-auto max-w-4xl text-center">
-          {/* Enhanced Header */}
-          <div className="flex justify-center items-center mb-8">
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 border border-white/20">
-              <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
-              <span className="text-white uppercase tracking-wider text-sm font-semibold">
-                Get in touch
-              </span>
-              <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 justify-items-center">
+              {projectStack.map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
             </div>
           </div>
 
-          {/* Heading */}
-          <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
-            Ready to Start Your Project?
-          </h2>
+          {/* Contact section */}
+          <div className="mb-16 bg-gradient-to-br from-[#007bff] to-blue-600 px-4 py-16 sm:px-6 lg:px-8 rounded-2xl mx-4">
+            <div className="mx-auto max-w-4xl text-center">
+              {/* Enhanced Header */}
+              <div className="flex justify-center items-center mb-8">
+                <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 border border-white/20">
+                  <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
+                  <span className="text-white uppercase tracking-wider text-sm font-semibold">
+                    Get in touch
+                  </span>
+                  <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
+                </div>
+              </div>
 
-          {/* Subtext */}
-          <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
-            I'm always excited to take on new challenges and collaborate on
-            innovative projects. Let's discuss how we can work together.
-          </p>
+              {/* Heading */}
+              <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
+                Ready to Start Your Project?
+              </h2>
 
-          {/* Enhanced Input + Button Container */}
-          <div className="flex flex-col sm:flex-row justify-center items-stretch gap-4 max-w-lg mx-auto">
-            {/* Input Field */}
-            <div className="flex-1">
-              <input
-                type="text"
-                value={emailMessage}
-                onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                  setEmailMessage(e.target.value)
-                }
-                placeholder="Tell me about your project..."
-                className="w-full h-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-blue-200 focus:outline-none focus:ring-2 focus:ring-white focus:bg-white/20 transition-all duration-300 hover:bg-white/15"
-              />
+              {/* Subtext */}
+              <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
+                I'm always excited to take on new challenges and collaborate on
+                innovative projects. Let's discuss how we can work together.
+              </p>
+
+              {/* Enhanced Input + Button Container */}
+              <div className="flex flex-col sm:flex-row justify-center items-stretch gap-4 max-w-lg mx-auto">
+                {/* Input Field */}
+                <div className="flex-1">
+                  <input
+                    type="text"
+                    value={emailMessage}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                      setEmailMessage(e.target.value)
+                    }
+                    placeholder="Tell me about your project..."
+                    className="w-full h-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-blue-200 focus:outline-none focus:ring-2 focus:ring-white focus:bg-white/20 transition-all duration-300 hover:bg-white/15"
+                  />
+                </div>
+
+                {/* Button */}
+                <a
+                  href={`mailto:mankajr11@gmail.com?subject=Opportunity%20to%20Connect%20–%20Saw%20Your%20Portfolio&body=${encodeURIComponent(
+                    emailMessage
+                  )}`}
+                  className="inline-flex items-center justify-center px-8 py-3 bg-white text-[#007bff] font-semibold rounded-lg shadow-lg hover:bg-gray-50 hover:scale-105 hover:shadow-xl transition-all duration-300 whitespace-nowrap min-w-[140px]"
+                >
+                  Reach Me
+                  <svg
+                    className="ml-2 w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M14 5l7 7m0 0l-7 7m7-7H3"
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              {/* Optional: Additional Contact Info */}
+              <div className="mt-8 pt-8 border-t border-white/20">
+                <p className="text-blue-100 text-sm">
+                  Prefer email? Reach me directly at{" "}
+                  <a
+                    href="mailto:mankajr11@gmail.com"
+                    className="text-white font-semibold hover:underline"
+                  >
+                    mankajr11@gmail.com
+                  </a>
+                </p>
+              </div>
             </div>
-
-            {/* Button */}
-            <a
-              href={`mailto:mankajr11@gmail.com?subject=Opportunity%20to%20Connect%20–%20Saw%20Your%20Portfolio&body=${encodeURIComponent(
-                emailMessage
-              )}`}
-              className="inline-flex items-center justify-center px-8 py-3 bg-white text-[#007bff] font-semibold rounded-lg shadow-lg hover:bg-gray-50 hover:scale-105 hover:shadow-xl transition-all duration-300 whitespace-nowrap min-w-[140px]"
-            >
-              Reach Me
-              <svg
-                className="ml-2 w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M14 5l7 7m0 0l-7 7m7-7H3"
-                />
-              </svg>
-            </a>
-          </div>
-
-          {/* Optional: Additional Contact Info */}
-          <div className="mt-8 pt-8 border-t border-white/20">
-            <p className="text-blue-100 text-sm">
-              Prefer email? Reach me directly at{" "}
-              <a
-                href="mailto:mankajr11@gmail.com"
-                className="text-white font-semibold hover:underline"
-              >
-                mankajr11@gmail.com
-              </a>
-            </p>
           </div>
         </div>
       </div>
