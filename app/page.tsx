@@ -14,11 +14,11 @@ export default function Home() {
       <div className="mx-auto max-w-7xl px-4">
         <div className="mb-24 relative mx-auto max-w-7xl mt-4 md:mt-16 px-4 flex flex-col justify-center items-center gap-12">
           <div className="text-center max-w-2xl mx-auto">
-            <h1 className="text-2xl md:text-5xl font-bold mt-4">
-              <span className="text-xl leading-loose md:leading-loose md:text-5xl font-light text-gray-800">
-                I'm
-              </span>{" "}
-              <span className="text-gray-800"> Abdirahman </span>
+            <h1 className="text-3xl md:text-6xl font-bold text-gray-900 mb-4">
+              <span className="block text-xl md:text-2xl font-light text-gray-600 mb-2">
+                Hello, I'm
+              </span>
+              Abdirahman{" "}
               <span className="relative inline-block text-[#007bff]">
                 Kooshin
                 <svg
@@ -36,8 +36,9 @@ export default function Home() {
               </span>
             </h1>
 
-            <h2 className="text-xl md:text-2xl font- text-gray-700">
-              <span>Web Designer & Developer Enthusiast</span>
+            <h2 className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed">
+              Full-Stack Developer & UI/UX Designer crafting modern, scalable
+              web experiences
             </h2>
           </div>
           <div className="z-10 inline-block relative">
