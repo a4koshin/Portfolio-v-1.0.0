@@ -63,7 +63,7 @@ const Contact = () => {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           Let's Start a Conversation
         </h1>
-        <p className="text-gray-600 text-lg mx-auto max-w-xl leading-relaxed">
+        <p className="text-gray-600 text-lg mx-auto max-w-sm leading-relaxed">
           I'm always excited to take on new challenges and collaborate on
           innovative projects. Reach out via WhatsApp—let's create something
           amazing together!
