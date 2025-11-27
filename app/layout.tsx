@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Kooshin" }],
   creator: "Kooshin",
   icons: {
-    icon: "/favicon.svg",
+    icon: [{ url: "/favicon.svg" }],
   },
 };
 
