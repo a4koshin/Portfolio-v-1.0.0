@@ -8,7 +8,7 @@ import ProjectCard from "@/components/ProjectCard";
 import { projectStack } from "@/constant/data";
 
 export default function Home() {
-  const [emailMessage, setEmailMessage] = useState("");
+  const [emailMessage, setEmailMessage] = useState<string>("");
   return (
     <>
       <div className="mb-32">
@@ -230,7 +230,7 @@ export default function Home() {
                 setEmailMessage(e.target.value)
               }
               placeholder="Write your message..."
-              className="w-full max-w-md sm:w-auto px-4 py-2 md:px-6 md:py-3 border border-gray-300 outline-none rounded-lg focus:ring-2 focus:ring-white transition"
+              className="w-full text-white max-w-md sm:w-auto px-4 py-2 md:px-6 md:py-3 border-2 border-gray-300 outline-none rounded-lg focus:ring-2 focus:ring-white transition"
             />
 
             <a
