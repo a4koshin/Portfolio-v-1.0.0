@@ -117,7 +117,7 @@ const AboutPage = () => {
       {/* Enhanced Header */}
       <div className="text-center md:text-start mb-16">
         <div className="flex justify-center md:justify-start items-start mb-6">
-          <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-2 border border-blue-100">
+          <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
             <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
             <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
               About Me
