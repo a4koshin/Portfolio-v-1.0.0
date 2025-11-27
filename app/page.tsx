@@ -193,11 +193,12 @@ export default function Home() {
         </div>
       </div>
       {/* Some projects */}
-      <div className=" mb-36">
+      <div className="mb-36">
         <div className="mx-auto max-w-7xl px-4">
-          <h3 className="font-meduim text-center mb-12 text-[#007bff]">
+          <h3 className="font-medium text-center mb-12 text-[#007bff]">
             Projects
           </h3>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 justify-items-center">
             {projectStack.map((project) => (
               <ProjectCard key={project.id} project={project} />
@@ -206,28 +207,37 @@ export default function Home() {
         </div>
       </div>
 
+      {/* Contact section */}
       <div className="mb-16 bg-[#007bff] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24 rounded-md">
         <div className="mx-auto max-w-7xl">
-          <h2 className="text-xl font-bold text-white text-center mb-4 sm:text-2xl sm:mb-6 md:text-4xl">
+          {/* Heading */}
+          <h2 className="text-center text-xl sm:text-2xl md:text-4xl font-bold text-white mb-4 sm:mb-6">
             Like what you see? Let's work together!
           </h2>
-          <p className="text-base text-blue-100 text-center mb-6 max-w-2xl mx-auto sm:text-lg sm:mb-8 md:text-xl">
+
+          {/* Subtext */}
+          <p className="text-center text-base sm:text-lg md:text-xl text-blue-100 mb-6 sm:mb-8 max-w-2xl mx-auto">
             I'm always excited to take on new challenges and collaborate on
             innovative projects.
           </p>
-          <div className="flex flex-col justify-center items-center gap-3 sm:flex-row sm:gap-4 md:gap-6">
+
+          {/* Input + Button */}
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-4 md:gap-6">
             <input
               type="text"
               value={emailMessage}
-              onChange={(e) => setEmailMessage(e.target.value)}
+              onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                setEmailMessage(e.target.value)
+              }
               placeholder="Write your message..."
-              className="px-4 py-2 outline-none border border-gray-300 rounded-lg focus:ring-1 focus:ring-white transition w-full max-w-md sm:max-w-none sm:w-auto md:px-6 md:py-3"
+              className="w-full max-w-md sm:w-auto px-4 py-2 md:px-6 md:py-3 border border-gray-300 outline-none rounded-lg focus:ring-2 focus:ring-white transition"
             />
+
             <a
               href={`mailto:mankajr11@gmail.com?subject=Opportunity%20to%20Connect%20–%20Saw%20Your%20Portfolio&body=${encodeURIComponent(
                 emailMessage
               )}`}
-              className="px-6 py-2 bg-white text-blue-600 rounded-lg shadow hover:bg-gray-100 transition w-full text-center sm:w-auto md:px-8 md:py-3"
+              className="w-full sm:w-auto px-6 md:px-8 py-2 md:py-3 bg-white text-blue-600 rounded-lg shadow hover:bg-gray-100 transition text-center font-medium"
             >
               Reach Me
             </a>
