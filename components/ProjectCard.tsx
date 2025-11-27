@@ -2,11 +2,11 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-interface Project {
+export interface Project {
   name: string;
   description: string;
   link: string;
-  img: string;
+  img: string; // path from /public
   icons: React.ComponentType<React.SVGProps<SVGSVGElement>>[];
 }
 
@@ -17,25 +17,25 @@ interface ProjectCardProps {
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
     <div className="group bg-white border border-gray-200 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
-      {/* Project Image with Overlay Effect */}
+      {/* Image */}
       <Link
         href={project.link}
         target="_blank"
         rel="noopener noreferrer"
         className="block relative overflow-hidden rounded-lg"
       >
-        <div className="relative rounded-lg overflow-hidden border border-gray-50 bg-gray-100">
+        <div className="relative h-48 rounded-lg overflow-hidden border border-gray-50 bg-gray-100">
           <Image
             src={project.img}
             alt={project.name}
             fill
-            className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+            className="object-cover group-hover:scale-110 transition-transform duration-500"
           />
-          <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300" />
+          <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-300" />
         </div>
       </Link>
 
-      {/* Text Content */}
+      {/* Content */}
       <div className="flex-grow pt-5 px-1">
         <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
           {project.name}
@@ -45,7 +45,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         </p>
       </div>
 
-      {/* Tech Stack with Better Spacing */}
+      {/* Icons */}
       <div className="mt-6 pt-4 border-t border-gray-100">
         <div className="flex justify-center gap-5">
           {project.icons.map((Icon, index) => (
