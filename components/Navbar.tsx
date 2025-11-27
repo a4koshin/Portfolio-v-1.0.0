@@ -35,8 +35,18 @@ const Navbar: React.FC = () => {
   return (
     <nav className="fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto backdrop-blur-md border border-gray-200 rounded-full z-50 px-6 py-1">
       <div className="flex items-center justify-between w-full gap-8">
-        <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center relative">
-          <Image src="/logo.png" height={80} width={80} alt="Logo" className="w-9 h-9" />
+        <Link
+          href="/"
+          onClick={() => setIsOpen(false)}
+          className="flex items-center relative"
+        >
+          <Image
+            src="/logo.svg"
+            height={80}
+            width={80}
+            alt="Logo"
+            className="w-9 h-9"
+          />
         </Link>
         <button className="relative z-50" onClick={toggleMenuHandler}>
           {isOpen ? (
