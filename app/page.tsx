@@ -45,7 +45,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-[#007bff] rounded-full -z-10 blur-[90px] opacity-30 transform scale-110"></div>
 
               <Image
-                src="/me1.png"
+                src="/me2.png"
                 width={680}
                 height={180}
                 alt="me"

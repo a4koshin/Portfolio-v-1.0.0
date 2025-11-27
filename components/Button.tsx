@@ -1,14 +1,10 @@
 import React from "react";
-import  Link  from "next/link";
+import Link from "next/link";
 
-
-interface ButtonProps{
-  text: string,
-  to: string,
+interface ButtonProps {
+  text: string;
+  to: string;
 }
-
-
-
 
 const Button: React.FC<ButtonProps> = ({ text, to }) => {
   return (
