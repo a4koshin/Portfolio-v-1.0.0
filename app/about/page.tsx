@@ -183,7 +183,7 @@ const AboutPage = () => {
           </div>
 
           {/* Tab Content */}
-          <div className="min-h-[400px]">
+          <div className="min-h-[400px] cursor-pointer">
             {selectedTab === "Profile" ? ProfileContent : EducationContent}
           </div>
 
