@@ -1,12 +1,11 @@
-'use client'
+"use client";
 import Image from "next/image";
 import React, { useState } from "react";
 import Button from "@/components/Button";
-import  Link  from "next/link";
+import Link from "next/link";
 import { techStack } from "@/constant/data";
 import ProjectCard from "@/components/ProjectCard";
 import { projectStack } from "@/constant/data";
-
 
 export default function Home() {
   const [emailMessage, setEmailMessage] = useState("");
@@ -46,7 +45,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-[#007bff] rounded-full -z-10 blur-[90px] opacity-30 transform scale-110"></div>
 
               <Image
-                src="/me.png"
+                src="/me1.png"
                 width={680}
                 height={180}
                 alt="me"

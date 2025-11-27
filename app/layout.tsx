@@ -15,15 +15,21 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Kooshin",
-  description: "Developer & Designer specializing in intuitive interfaces and impactful web/mobile solutions.",
-  keywords: ["Software Developer", "UI/UX Designer", "React", "Next.js", "Web Developer", "Portfolio"],
+  description:
+    "Developer & Designer specializing in intuitive interfaces and impactful web/mobile solutions.",
+  keywords: [
+    "Software Developer",
+    "UI/UX Designer",
+    "React",
+    "Next.js",
+    "Web Developer",
+    "Portfolio",
+  ],
   authors: [{ name: "Kooshin" }],
   creator: "Kooshin",
   icons: {
-    icon: "/favicon.svg",        
-
+    icon: "/favicon.svg",
   },
- 
 };
 
 export default function RootLayout({
