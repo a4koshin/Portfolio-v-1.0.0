@@ -143,7 +143,7 @@ const AboutPage = () => {
               src="/kooshin.jpeg"
               width={800}
               height={800}
-              alt="Abdirahman Kooshin - Full Stack Developer"
+              alt="Developer"
               className="relative w-full rounded-2xl shadow-lg group-hover:scale-105 transition-all duration-500 ease-out"
               priority
             />
