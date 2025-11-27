@@ -53,9 +53,9 @@ const Navbar: React.FC = () => {
           onClick={toggleMenuHandler}
         >
           {isOpen ? (
-            <HiOutlineMinus className="size-8 text-gray-800 bg-gray-400/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm hover:shadow-md transition-all duration-300" />
+            <HiOutlineMinus className="size-8 text-blue-500 bg-blue-300/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm hover:shadow-md transition-all duration-300" />
           ) : (
-            <HiOutlineMenuAlt4 className="size-8 text-gray-800 bg-gray-400/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm hover:shadow-md transition-all duration-300" />
+            <HiOutlineMenuAlt4 className="size-8 text-blue-500 bg-blue-300/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm hover:shadow-md transition-all duration-300" />
           )}
         </button>
       </div>
