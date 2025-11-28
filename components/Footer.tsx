@@ -7,7 +7,7 @@ import { MdEmail } from "react-icons/md";
 
 const Footer: React.FC = () => {
   return (
-    <div className=" border-t-2 border-gray-900/10 mx-auto max-w-7xl px-4 mt-16 rounded-2xl">
+    <div className=" border-t-2 border-gray-900/10 mx-auto max-w-7xl px-4 mt-16 rounded-4xl">
       <div className="flex justify-between items-center flex-row py-6">
         <Link href="/" className="flex items-center group">
           <Image
