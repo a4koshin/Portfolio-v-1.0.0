@@ -41,7 +41,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`antialiased font-sans ${geistSans.variable} ${geistMono.variable}`}
+        style={{
+          fontFamily: `var(--font-geist-sans), sans-serif`,
+        }}
       >
         <Navbar />
 
