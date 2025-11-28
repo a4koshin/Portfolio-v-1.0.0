@@ -106,9 +106,9 @@ for more options.
 
 🔹 Contact
 
-GitHub: a4koshin
+GitHub: [a4koshin](https://github.com/a4koshin)
 
-LinkedIn: Abdirahman Kooshin
+LinkedIn: [Abdirahman Kooshin](https://www.linkedin.com/in/abdirahman-kooshin-451b45365/)
 
 Email: mankajr11@gmail.com
 
