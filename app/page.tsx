@@ -44,6 +44,9 @@ export default function Home() {
           <div className="z-10 inline-block relative">
             <div className="absolute inset-0 bg-[#007bff] rounded-full -z-10 blur-[90px] opacity-30 transform scale-110"></div>
 
+            {/* Bottom fade overlay */}
+            <div className="absolute bottom-0 md:bottom-2 left-0 w-full h-20 bg-gradient-to-t from-blue-200 to-transparent pointer-events-none rounded-b-full"></div>
+
             <Image
               src="/me2.png"
               width={680}
@@ -54,6 +57,7 @@ export default function Home() {
               priority
             />
           </div>
+
           <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group">
             {/* Enhanced animated background elements */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
