@@ -123,5 +123,3 @@ You just need to:
 1. Create a file called `README.md` in your repo root.
 2. Paste this content.
 3. Commit and push to GitHub.
-
-If you want, I can **also make it look “fancy”** with badges and a live screenshot GIF for a professional GitHub portfolio look.
