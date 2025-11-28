@@ -40,10 +40,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased mx-auto max-w-7xl pt-16 md:pt-12 `}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <Navbar />
-        {children}
+        <main className="mx-auto max-w-7xl pt-16 md:pt-12">{children}</main>
         <Footer />
       </body>
     </html>
