@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
   }, [isOpen]);
 
   return (
-    <nav className="fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto backdrop-blur-md  border border-gray-200/80 rounded-full z-50 px-6 py-2 shadow-lg shadow-blue-500/5 hover:shadow-blue-500/10 transition-all duration-300">
+    <nav className="mx-auto max-w-7xl fixed top-4 right-4 md:right-[312px] flex justify-between items-center w-auto backdrop-blur-sm  border border-gray-200/80 rounded-full z-50 px-6 py-2 shadow-lg shadow-blue-500/5 hover:shadow-blue-500/10 transition-all duration-300">
       <div className="flex items-center justify-between w-full gap-8">
         <Link
           href="/"
