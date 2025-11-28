@@ -34,16 +34,18 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <Navbar />
-        <main className="mx-auto max-w-7xl pt-16 md:pt-12">{children}</main>
+        <main className="mx-auto max-w-7xl pt-16 md:pt-12 px-4">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>
