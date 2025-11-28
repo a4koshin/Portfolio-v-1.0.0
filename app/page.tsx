@@ -11,7 +11,7 @@ export default function Home() {
   const [emailMessage, setEmailMessage] = useState<string>("");
   return (
     <>
-      <div className="mx-auto max-w-7xl px-4 bg-red-500">
+      <div className="mx-auto max-w-7xl px-4">
         <div className="mb-24 relative mx-auto max-w-7xl mt-4 md:mt-16 px-4 flex flex-col justify-center items-center gap-12">
           <div className="text-center max-w-2xl mx-auto">
             <h1 className="text-3xl md:text-6xl font-bold text-gray-900 mb-4">
