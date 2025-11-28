@@ -9,14 +9,14 @@ import { MdEmail } from "react-icons/md";
 
 const Footer: React.FC = () => {
   return (
-    <div className=" border-t-2 border-gray-900/10 mx-auto max-w-7xl px-4 mt-16 rounded-4xl">
-      <div className="flex justify-between items-center flex-row py-6">
+    <footer className="mx-auto max-w-7xl px-4 mt-20 border-t border-gray-200/70">
+      <div className="flex justify-between items-center py-6">
         <Link href="/" className="flex items-center group">
           <Image
             src="/logo.png"
             width={80}
             height={80}
-            alt="Abdirahman Kooshin - Logo"
+            alt="Kooshin Logo"
             className="w-16 h-16 md:w-20 md:h-20 transition-all duration-300 group-hover:scale-110"
           />
         </Link>
@@ -25,36 +25,32 @@ const Footer: React.FC = () => {
           © 2024 Abdirahman Kooshin
         </p>
 
-        <div className="flex justify-center items-center gap-4 text-gray-500">
+        <div className="flex items-center gap-4 text-gray-500">
           <Link
             href="https://github.com/a4koshin"
             target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200/60 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow-md group"
+            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
           >
-            <FaGithub className="text-lg group-hover:text-[#007bff] transition-colors duration-300" />
+            <FaGithub className="text-lg group-hover:text-[#007bff]" />
           </Link>
 
           <Link
             href="https://www.linkedin.com/in/abdirahman-kooshin-451b45365/"
             target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200/60 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow-md group"
+            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
           >
-            <ImLinkedin className="text-lg group-hover:text-[#007bff] transition-colors duration-300" />
+            <ImLinkedin className="text-lg group-hover:text-[#007bff]" />
           </Link>
 
           <a
             href="mailto:mankajr11@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200/60 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow-md group"
+            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
           >
-            <MdEmail className="text-lg group-hover:text-[#007bff] transition-colors duration-300" />
+            <MdEmail className="text-lg group-hover:text-[#007bff]" />
           </a>
         </div>
       </div>
-    </div>
+    </footer>
   );
 };
 
