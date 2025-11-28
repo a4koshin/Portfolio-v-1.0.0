@@ -63,6 +63,7 @@ in your browser.
 Start editing app/page.tsx to see live updates.
 
 🔹 Folder Structure
+
 Portfolio-v-1.0.0/
 ├─ app/
 │ ├─ layout.tsx # Main layout (Navbar + Footer + global font)
