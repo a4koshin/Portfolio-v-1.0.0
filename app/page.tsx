@@ -78,7 +78,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="w-full max-w-md md:absolute md:top-96 md:-right-8 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0">
+          <div className="w-full max-w-md md:absolute md:top-96 md:-right-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0">
             {/* Enhanced animated background elements */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
 
