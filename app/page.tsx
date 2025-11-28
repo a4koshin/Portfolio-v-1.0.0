@@ -11,7 +11,7 @@ export default function Home() {
   const [emailMessage, setEmailMessage] = useState<string>("");
   return (
     <>
-      <div className="mx-auto max-w-7xl px-4">
+      <div className="mx-auto max-w-7xl px-4 bg-red-500">
         <div className="mb-24 relative mx-auto max-w-7xl mt-4 md:mt-16 px-4 flex flex-col justify-center items-center gap-12">
           <div className="text-center max-w-2xl mx-auto">
             <h1 className="text-3xl md:text-6xl font-bold text-gray-900 mb-4">
@@ -54,7 +54,7 @@ export default function Home() {
               priority
             />
           </div>
-          <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-8 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group">
+          <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group">
             {/* Enhanced animated background elements */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
 
