@@ -118,9 +118,3 @@ This project is open-source and available under the MIT License
 .
 
 ---
-
-You just need to:
-
-1. Create a file called `README.md` in your repo root.
-2. Paste this content.
-3. Commit and push to GitHub.
