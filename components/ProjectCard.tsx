@@ -16,7 +16,7 @@ interface ProjectCardProps {
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
-    <div className="group bg-white border border-gray-200 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+    <div className="group bg-white border border-gray-50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
       {/* Image */}
       <Link
         href={project.link}
@@ -51,7 +51,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
           {project.icons.map((Icon, index) => (
             <Icon
               key={index}
-              className="w-7 h-7 text-gray-700 hover:text-blue-600 transition-colors duration-200 hover:scale-110"
+              className="w-7 h-7 text-gray-400 hover:text-blue-600 transition-colors duration-200 hover:scale-110"
             />
           ))}
         </div>
