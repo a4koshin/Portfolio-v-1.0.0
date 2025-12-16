@@ -64,6 +64,7 @@ Start editing app/page.tsx to see live updates.
 
 🔹 Folder Structure
 
+```text
 Portfolio-v-1.0.0/
 ├─ app/
 │ ├─ layout.tsx # Main layout (Navbar + Footer + global font)
@@ -80,6 +81,7 @@ Portfolio-v-1.0.0/
 ├─ globals.css # Tailwind CSS & font variables
 ├─ package.json
 └─ next.config.js
+```
 
 🔹 Learn More
 
