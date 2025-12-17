@@ -9,7 +9,7 @@ interface ButtonProps {
 const Button: React.FC<ButtonProps> = ({ text, to }) => {
   return (
     <>
-      <style>{`
+      {/* <style>{`
         @keyframes rotate {
           100% {
             transform: rotate(1turn);
@@ -42,16 +42,17 @@ const Button: React.FC<ButtonProps> = ({ text, to }) => {
           );
           animation: rotate 4s linear infinite;
         }
-      `}</style>
-
-      <Link
-        href={to}
-        className="rainbow relative z-0 overflow-hidden p-0.5 flex items-center justify-center rounded-md hover:scale-105 transition duration-300 active:scale-100"
-      >
-        <span className="px-8 text-sm py-3 text-blue-500 rounded-md border-blue-500 font-medium backdrop-blur">
-          {text}
-        </span>
-      </Link>
+      `}</style> */}
+      <div className="bg-blue-500 rounded-md mt-8">
+        <Link
+          href={to}
+          className="rainbow relative z-0 overflow-hidden p-0.5 flex items-center justify-center rounded-md hover:scale-105 transition duration-300 active:scale-100"
+        >
+          <span className="px-8 text-sm py-3 text-white rounded-md border-blue-500 font-medium backdrop-blur">
+            {text}
+          </span>
+        </Link>
+      </div>
     </>
   );
 };
