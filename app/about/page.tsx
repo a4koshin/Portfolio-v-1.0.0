@@ -116,13 +116,11 @@ const AboutPage = () => {
     <div className="mx-auto max-w-7xl px-8 py-16">
       {/* Enhanced Header */}
       <div className="text-center md:text-start mb-16">
-        <div className="flex justify-center md:justify-start items-start mb-6">
-          <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
-            <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-            <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
+        <div className="text-start mb-16">
+          <div className="inline-flex flex-col items-center gap-1">
+            <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
               About Me
             </span>
-            <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
           </div>
         </div>
 
