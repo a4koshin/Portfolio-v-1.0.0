@@ -9,7 +9,7 @@ import { MdEmail } from "react-icons/md";
 
 const Footer: React.FC = () => {
   return (
-    <footer className="mx-auto max-w-7xl px-4 mt-20 border-t border-gray-200 rounded-2xl">
+    <footer className="mx-auto max-w-7xl px-4 mt-20 border-t border-gray-200  rounded-2xl">
       <div className="flex justify-between items-center py-6">
         <Link href="/" className="flex items-center group">
           <Image
@@ -21,8 +21,11 @@ const Footer: React.FC = () => {
           />
         </Link>
 
+        {/* <p className="text-gray-500 text-sm md:text-base font-medium">
+          © {new Date().getFullYear()} Abdirahman Kooshin
+        </p> */}
         <p className="text-gray-500 text-sm md:text-base font-medium">
-          © 2024 Abdirahman Kooshin
+          © {new Date().getFullYear()} Abdirahman Kooshin
         </p>
 
         <div className="flex items-center gap-4 text-gray-500">
