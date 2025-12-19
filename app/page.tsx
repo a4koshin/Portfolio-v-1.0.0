@@ -123,13 +123,12 @@ export default function Home() {
           <div className="mx-auto max-w-7xl px-4">
             {/* Professional Header */}
             <div className="text-center mb-16">
-              <div className="flex justify-center items-center mb-6">
-                <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100 shadow-sm">
-                  <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-                  <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
+              <div className="text-center mb-16">
+                <div className="inline-block">
+                  <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
                     Technologies
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
                   </span>
-                  <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
                 </div>
               </div>
 
@@ -183,15 +182,12 @@ export default function Home() {
         {/* ABout section */}
         <div className="mb-24">
           {/* Enhanced Header Section */}
-          <div className="text-center mb-12">
-            <div className="flex justify-center items-center mb-6">
-              <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
-                <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-                <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
-                  About Me
-                </span>
-                <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-              </div>
+          <div className="text-center mb-16">
+            <div className="inline-block">
+              <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
+                About Me
+                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
+              </span>
             </div>
           </div>
 
@@ -279,15 +275,12 @@ export default function Home() {
         {/* Some projects */}
         <div className="mb-36 mt-32">
           {/* Minimal Header */}
-          <div className="text-center mb-12">
-            <div className="flex justify-center items-center mb-6">
-              <div className="inline-flex items-center gap-4 bg-blue-50 rounded-full px-6 py-3 border border-blue-100">
-                <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-                <span className="text-[#007bff] uppercase tracking-wider text-sm font-semibold">
-                  Projects
-                </span>
-                <div className="w-2 h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-              </div>
+          <div className="text-center mb-16">
+            <div className="inline-block">
+              <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
+                Projects
+                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
+              </span>
             </div>
           </div>
 
@@ -329,13 +322,12 @@ export default function Home() {
         <div className="mb-16 bg-gradient-to-br from-[#007bff] to-blue-600 px-4 py-16 sm:px-6 lg:px-8 rounded-2xl mx-4">
           <div className="mx-auto max-w-4xl text-center">
             {/* Enhanced Header */}
-            <div className="flex justify-center items-center mb-8">
-              <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 border border-white/20">
-                <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
-                <span className="text-white uppercase tracking-wider text-sm font-semibold">
+            <div className="text-center mb-16">
+              <div className="inline-block">
+                <span className="text-white tracking-[0.2em] text-xs font-semibold relative pb-2">
                   Get in touch
+                  <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-white"></div>
                 </span>
-                <div className="w-2 h-2 bg-white rounded-full animate-pulse"></div>
               </div>
             </div>
 
