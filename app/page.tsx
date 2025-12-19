@@ -124,10 +124,9 @@ export default function Home() {
             {/* Professional Header */}
             <div className="text-center mb-16">
               <div className="text-center mb-16">
-                <div className="inline-block">
-                  <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
+                <div className="inline-flex flex-col items-center gap-1">
+                  <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
                     Technologies
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
                   </span>
                 </div>
               </div>
@@ -183,10 +182,9 @@ export default function Home() {
         <div className="mb-24">
           {/* Enhanced Header Section */}
           <div className="text-center mb-16">
-            <div className="inline-block">
-              <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
+            <div className="inline-flex flex-col items-center gap-1">
+              <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
                 About Me
-                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
               </span>
             </div>
           </div>
@@ -276,10 +274,9 @@ export default function Home() {
         <div className="mb-36 mt-32">
           {/* Minimal Header */}
           <div className="text-center mb-16">
-            <div className="inline-block">
-              <span className="text-blue-500  tracking-[0.2em] text-xs font-semibold relative pb-2">
+            <div className="inline-flex flex-col items-center gap-1">
+              <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
                 Projects
-                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-blue-400/50"></div>
               </span>
             </div>
           </div>
@@ -323,10 +320,9 @@ export default function Home() {
           <div className="mx-auto max-w-4xl text-center">
             {/* Enhanced Header */}
             <div className="text-center mb-16">
-              <div className="inline-block">
-                <span className="text-white tracking-[0.2em] text-xs font-semibold relative pb-2">
+              <div className="inline-flex flex-col items-center gap-1">
+                <span className="text-white   tracking-[0.3em] text-xs font-semibold px-2">
                   Get in touch
-                  <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-8 h-px bg-white"></div>
                 </span>
               </div>
             </div>
