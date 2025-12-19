@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
           <Link
             href="https://github.com/a4koshin"
             target="_blank"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
+            className="p-2 rounded-full bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:shadow group"
           >
             <FaGithub className="text-lg group-hover:text-[#007bff]" />
           </Link>
@@ -40,14 +40,14 @@ const Footer: React.FC = () => {
           <Link
             href="https://www.linkedin.com/in/abdirahman-kooshin-451b45365/"
             target="_blank"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
+            className="p-2 rounded-full bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:shadow group"
           >
             <ImLinkedin className="text-lg group-hover:text-[#007bff]" />
           </Link>
 
           <a
             href="mailto:mankajr11@gmail.com"
-            className="p-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:scale-110 hover:shadow group"
+            className="p-2 rounded-full bg-gray-50 border border-gray-200 hover:bg-white hover:border-gray-300 hover:text-gray-800 transition-all duration-300 hover:shadow group"
           >
             <MdEmail className="text-lg group-hover:text-[#007bff]" />
           </a>
