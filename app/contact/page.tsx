@@ -50,13 +50,11 @@ const Contact = () => {
     <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
       {/* Enhanced Header Section */}
       <div className="text-center mb-12 sm:mb-16">
-        <div className="flex justify-center items-center mb-4 sm:mb-6">
-          <div className="inline-flex items-center gap-2 sm:gap-4 bg-blue-50 rounded-full px-4 sm:px-6 py-2 sm:py-3 border border-blue-100">
-            <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-            <span className="text-[#007bff] uppercase tracking-wider text-xs sm:text-sm font-semibold">
-              Get In Touch
+        <div className="text-center mb-16">
+          <div className="inline-flex flex-col items-center gap-1">
+            <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
+              Get in touch
             </span>
-            <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#007bff] rounded-full animate-pulse"></div>
           </div>
         </div>
 
