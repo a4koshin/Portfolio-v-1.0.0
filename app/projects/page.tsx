@@ -9,13 +9,11 @@ const ProjectsPage = () => {
       {/* Minimal Header */}
       <div className="text-center md:text-start mb-12 sm:mb-16">
         {/* Enhanced Badge */}
-        <div className="flex justify-center md:justify-start items-center mb-4 sm:mb-6">
-          <div className="inline-flex items-center gap-3 sm:gap-4 bg-blue-50 rounded-full px-4 sm:px-6 py-2 sm:py-3 border border-blue-100">
-            <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#007bff] rounded-full animate-pulse"></div>
-            <span className="text-[#007bff] uppercase tracking-wider text-xs sm:text-sm font-semibold">
-              My Work
+        <div className="text-start mb-16">
+          <div className="inline-flex flex-col items-center gap-1">
+            <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
+              Projects
             </span>
-            <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#007bff] rounded-full animate-pulse"></div>
           </div>
         </div>
 
