@@ -19,7 +19,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
   return (
     <div
-      className="group bg-white border border-gray-50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+      className="group bg-white border border-gray-200/50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
       onMouseEnter={() => setIsHover(true)}
       onMouseLeave={() => setIsHover(false)}
     >
@@ -52,7 +52,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
       </div>
 
       {/* Icons */}
-      {isHover && (
+      {/* {isHover && (
         <div className="mt-6 border-t border-gray-100">
           <div className="flex justify-center gap-5">
             {project.icons.map((Icon, index) => (
@@ -63,7 +63,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
             ))}
           </div>
         </div>
-      )}
+      )} */}
     </div>
   );
 };
