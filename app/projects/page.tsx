@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { projectStack } from "@/constant/data";
+import { projectStack } from "@/constant/techStacks";
 import ProjectCard from "@/components/ProjectCard";
 
 const ProjectsPage = () => {
