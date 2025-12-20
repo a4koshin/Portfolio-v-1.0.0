@@ -3,9 +3,9 @@ import Image from "next/image";
 import React, { useState } from "react";
 import Button from "@/components/Button";
 import Link from "next/link";
-import { techStack } from "@/constant/data";
+import { techStack } from "@/constant/techStacks";
 import ProjectCard from "@/components/ProjectCard";
-import { projectStack } from "@/constant/data";
+import { projectStack } from "@/constant/techStacks";
 
 export default function Home() {
   const [emailMessage, setEmailMessage] = useState<string>("");
