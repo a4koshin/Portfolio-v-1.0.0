@@ -31,7 +31,7 @@ export const techStack = [
 export interface Project {
   id: number;
   name: string;
-  img: string; // imported image
+  img: string;
   description: string;
   link: string;
   icons: React.ComponentType[];
@@ -41,20 +41,11 @@ export interface Project {
 export const projectStack: Project[] = [
   {
     id: 0,
-    name: "Caalami Group",
-    img: "/caalamiWeb.jpg", // directly from public folder
+    name: "Immigrant Forum of Ostfold",
+    img: "/innvandrer.png",
     description:
-      "A comprehensive web application for managing and showcasing the activities of Caalami Group.",
-    link: "https://caalamigroup.com/",
-    icons: [SiFigma, RiReactjsLine, RiTailwindCssFill, RiSupabaseFill],
-  },
-  {
-    id: 1,
-    name: "Furniture E-commerce",
-    img: "/furniture.jpg",
-    description:
-      "A modern and responsive e-commerce website design for a furniture store, focusing on user experience and visual appeal.",
-    link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
+      "A modern, responsive platform built to support and engage the immigrant community in Østfold, emphasizing accessibility, intuitive user experience, and clean visual design. The project also includes a dedicated admin panel that enables efficient content management, user oversight, and platform administration.",
+    link: "https://innvandrerforumiostfold.no/",
     icons: [
       SiFigma,
       RiReactjsLine,
@@ -64,6 +55,16 @@ export const projectStack: Project[] = [
       SiExpress,
     ],
   },
+  {
+    id: 1,
+    name: "Caalami Group",
+    img: "/caalamiWeb.jpg", // directly from public folder
+    description:
+      "A comprehensive web application for managing and showcasing the activities of Caalami Group.",
+    link: "https://caalamigroup.com/",
+    icons: [SiFigma, RiReactjsLine, RiTailwindCssFill, RiSupabaseFill],
+  },
+
   {
     id: 2,
     name: "Task Management Web-App",
@@ -83,7 +84,7 @@ export const projectStack: Project[] = [
   {
     id: 3,
     name: "Giovanco E-commerce",
-    img: "/Giovanco.png",
+    img: "/rahila.png",
     description:
       "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
     link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
