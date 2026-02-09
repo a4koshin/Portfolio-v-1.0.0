@@ -55,6 +55,22 @@ export const projectStack: Project[] = [
       SiExpress,
     ],
   },
+   {
+    id: 3,
+    name: "Rahila Travel agency",
+    img: "/rahila.png",
+    description:
+      "A modern, responsive travel and booking platform designed to showcase destinations and services with clarity and appeal. The project emphasizes smooth navigation, informative content presentation, and a user-friendly experience that makes exploring and booking travel services simple and efficient.",
+    link: "https://www.rahilatravel.com/",
+    icons: [
+      SiFigma,
+      RiReactjsLine,
+      RiTailwindCssFill,
+      RiNodejsLine,
+      SiMongodb,
+      SiExpress,
+    ],
+  },
   {
     id: 1,
     name: "Caalami Group",
@@ -72,22 +88,6 @@ export const projectStack: Project[] = [
     description:
       "A task management web application that helps users organize, prioritize, and track their tasks efficiently.",
     link: "#",
-    icons: [
-      SiFigma,
-      RiReactjsLine,
-      RiTailwindCssFill,
-      RiNodejsLine,
-      SiMongodb,
-      SiExpress,
-    ],
-  },
-  {
-    id: 3,
-    name: "Giovanco E-commerce",
-    img: "/rahila.png",
-    description:
-      "A modern and responsive e-commerce website design, focusing on user experience and visual appeal.",
-    link: "https://www.behance.net/gallery/233077347/Furniture-e-commerce-web-design",
     icons: [
       SiFigma,
       RiReactjsLine,
