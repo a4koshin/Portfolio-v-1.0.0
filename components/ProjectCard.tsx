@@ -19,7 +19,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
   return (
     <div
-      className="group bg-white border border-gray-200/50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+      className="group bg-white border border-gray-200/50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl hover:border-blue-100 transition-all duration-300"
       onMouseEnter={() => setIsHover(true)}
       onMouseLeave={() => setIsHover(false)}
     >
@@ -46,7 +46,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
           {project.name}
         </h3>
-        <p className="text-sm text-gray-600 leading-relaxed line-clamp-3">
+        <p className="text-sm text-gray-600 leading-relaxed line-clamp-6">
           {project.description}
         </p>
       </div>
