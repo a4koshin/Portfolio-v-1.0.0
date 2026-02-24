@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -15,13 +15,9 @@ interface ProjectCardProps {
 }
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
-  const [isHover, setIsHover] = useState<boolean>(false);
-
   return (
     <div
-      className="group bg-white border border-gray-200/50 p-6 w-80 max-w-sm flex flex-col justify-between rounded-xl hover:border-blue-100 transition-all duration-300"
-      onMouseEnter={() => setIsHover(true)}
-      onMouseLeave={() => setIsHover(false)}
+      className="group bg-white border border-gray-200/50 p-6 w-full h-full flex flex-col justify-between rounded-xl hover:border-blue-100 transition-all duration-300"
     >
       {/* Image */}
       <Link
@@ -43,7 +39,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
       {/* Content */}
       <div className="flex-grow pt-5 px-1">
-        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
+        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#007bff] transition-colors">
           {project.name}
         </h3>
         <p className="text-sm text-gray-600 leading-relaxed line-clamp-6">
