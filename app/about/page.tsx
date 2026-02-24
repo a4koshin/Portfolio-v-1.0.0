@@ -136,13 +136,12 @@ const AboutPage = () => {
         {/* Enhanced Image */}
         <div className="flex-1 max-w-md mx-auto lg:mx-0">
           <div className="relative group">
-            <div className="absolute -inset-4 bg-gradient-to-r from-[#007bff] to-blue-600 rounded-2xl opacity-10 blur-xl group-hover:opacity-20 transition-opacity duration-500"></div>
             <Image
               src="/Kooshin.jpeg"
               width={800}
               height={800}
               alt="Developer"
-              className="relative w-full rounded-2xl shadow-lg group-hover:scale-105 transition-all duration-500 ease-out"
+              className="relative w-full rounded-2xl shadow-lg transition-all duration-500 ease-out"
               priority
             />
           </div>
@@ -196,7 +195,7 @@ const AboutPage = () => {
             ].map((skill) => (
               <span
                 key={skill}
-                className="px-4 py-2 bg-blue-50 text-[#007bff] text-sm font-medium rounded-full border border-blue-100 hover:bg-blue-100 transition-colors duration-300"
+                className="px-4 py-2 hover:bg-blue-50 text-[#007bff] text-sm font-medium rounded-full hover:border hoverborder-blue-100"
               >
                 {skill}
               </span>
