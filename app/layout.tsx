@@ -48,7 +48,7 @@ export default function RootLayout({
       >
         <Navbar />
 
-        <main className="mx-auto max-w-7xl px-4 pt-20">{children}</main>
+        <main className="w-full pt-20">{children}</main>
 
         <Footer />
       </body>
