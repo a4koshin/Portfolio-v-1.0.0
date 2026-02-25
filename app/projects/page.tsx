@@ -5,7 +5,7 @@ import ProjectCard from "@/components/ProjectCard";
 
 const ProjectsPage = () => {
   return (
-    <div className="w-full px-4 md:px-8 py-16">
+    <div className="w-full mx-auto max-w-7xl px-4 md:px-8 py-16">
       {/* Minimal Header */}
       <div className="text-center md:text-start mb-12 sm:mb-16">
         {/* Enhanced Badge */}
