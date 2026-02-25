@@ -42,11 +42,11 @@ export default function Home() {
             </h2>
           </div>
           <div className="z-10 inline-block relative">
-            <div className="absolute inset-0 bg-[#007bff]/35 rounded-full -z-10 blur-[90px] transform scale-110"></div>
+            <div className="absolute inset-x-4 top-0 bottom-16 bg-[#007bff]/35 rounded-full -z-10 blur-[90px] transform scale-110"></div>
 
             {/* Side blur overlays */}
-            <div className="absolute top-8 bottom-8 left-0 w-16 md:w-24 bg-gradient-to-r from-[#007bff]/35 to-transparent pointer-events-none rounded-l-full blur-2xl -z-10"></div>
-            <div className="absolute top-8 bottom-8 right-0 w-16 md:w-24 bg-gradient-to-l from-[#007bff]/35 to-transparent pointer-events-none rounded-r-full blur-2xl -z-10"></div>
+            <div className="absolute top-10 bottom-20 left-0 w-16 md:w-24 bg-gradient-to-r from-[#007bff]/35 to-transparent pointer-events-none rounded-l-full blur-2xl -z-10"></div>
+            <div className="absolute top-10 bottom-20 right-0 w-16 md:w-24 bg-gradient-to-l from-[#007bff]/35 to-transparent pointer-events-none rounded-r-full blur-2xl -z-10"></div>
 
             <Image
               src="/me2.png"
