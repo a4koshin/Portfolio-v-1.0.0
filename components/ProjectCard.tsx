@@ -26,7 +26,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         rel="noopener noreferrer"
         className="block relative overflow-hidden rounded-lg"
       >
-        <div className="relative h-48 rounded-lg overflow-hidden border border-gray-50 bg-gray-100">
+        <div className="relative h-68 rounded-lg overflow-hidden border border-gray-50 bg-gray-100">
           <Image
             src={project.img}
             alt={project.name}
