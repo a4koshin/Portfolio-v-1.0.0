@@ -42,11 +42,8 @@ export default function Home() {
             </h2>
           </div>
           <div className="z-10 inline-block relative">
-            <div className="absolute inset-x-4 top-0 bottom-16 bg-[#007bff]/35 rounded-full -z-10 blur-[90px] transform scale-110"></div>
-
-            {/* Side blur overlays */}
-            <div className="absolute top-10 bottom-20 left-0 w-16 md:w-24 bg-gradient-to-r from-[#007bff]/35 to-transparent pointer-events-none rounded-l-full blur-2xl -z-10"></div>
-            <div className="absolute top-10 bottom-20 right-0 w-16 md:w-24 bg-gradient-to-l from-[#007bff]/35 to-transparent pointer-events-none rounded-r-full blur-2xl -z-10"></div>
+            <div className="absolute inset-0 bg-[#007bff] rounded-full -z-10 blur-[90px] opacity-30 transform scale-110"></div>
+            <div className="absolute inset-x-10 bottom-4 h-16 md:h-20 bg-gradient-to-b from-transparent to-[#007bff]/20 rounded-full -z-10 blur-2xl"></div>
 
             <Image
               src="/me2.png"
@@ -54,6 +51,16 @@ export default function Home() {
               height={680}
               alt="me"
               className="w-[30rem] h-auto md:w-[40rem] md:h-auto"
+              style={{
+                WebkitMaskImage:
+                  "linear-gradient(to bottom, #000 0%, #000 70%, rgba(0,0,0,0.75) 84%, transparent 100%)",
+                maskImage:
+                  "linear-gradient(to bottom, #000 0%, #000 70%, rgba(0,0,0,0.75) 84%, transparent 100%)",
+                WebkitMaskRepeat: "no-repeat",
+                maskRepeat: "no-repeat",
+                WebkitMaskSize: "100% 100%",
+                maskSize: "100% 100%",
+              }}
               loading="eager"
               priority
             />
