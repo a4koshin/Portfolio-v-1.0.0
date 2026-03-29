@@ -55,7 +55,7 @@ export const projectStack: Project[] = [
       SiExpress,
     ],
   },
-   {
+  {
     id: 3,
     name: "Rahila Travel agency",
     img: "/rahila.png",
@@ -83,11 +83,11 @@ export const projectStack: Project[] = [
 
   {
     id: 2,
-    name: "Task Management Web-App",
-    img: "/taskmanagement.png",
+    name: "Orphan Care",
+    img: "/orphancare.png",
     description:
-      "A task management web application that helps users organize, prioritize, and track their tasks efficiently.",
-    link: "#",
+      "A modern charity web platform designed to support orphaned children by showcasing initiatives, enabling donations, and increasing awareness. The system includes a responsive UI, dynamic content management, and seamless user experience to connect donors with impactful causes.",
+    link: "https://orphan-care.vercel.app/",
     icons: [
       SiFigma,
       RiReactjsLine,
