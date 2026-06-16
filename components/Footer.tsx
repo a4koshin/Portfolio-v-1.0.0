@@ -21,9 +21,6 @@ const Footer: React.FC = () => {
           />
         </Link>
 
-        {/* <p className="text-gray-500 text-sm md:text-base font-medium">
-          © {new Date().getFullYear()} Abdirahman Kooshin
-        </p> */}
         <p className="text-gray-500 text-sm md:text-base font-medium">
           © {new Date().getFullYear()} Abdirahman Kooshin
         </p>
