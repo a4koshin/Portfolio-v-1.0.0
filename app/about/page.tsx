@@ -13,8 +13,12 @@ const AboutPage = () => {
         I'm Abdirahman Kooshin, a passionate{" "}
         <span className="font-semibold text-[#007bff]">
           Full-Stack Developer
-        </span>{" "}
-        and <span className="font-semibold text-[#007bff]">UI/UX Designer</span>
+        </span>
+        ,{" "}
+        <span className="font-semibold text-[#007bff]">
+          Machine Learning Developer
+        </span>
+        , and <span className="font-semibold text-[#007bff]">UI/UX Designer</span>
         , currently in my 3rd year of Computer Science studies at Jamhuriyo
         University of Science and Technology (Expected Graduation: 2026). I
         specialize in developing modern, scalable, and user-focused applications
@@ -42,14 +46,14 @@ const AboutPage = () => {
       </p>
 
       <p>
-        I'm also expanding my knowledge in{" "}
+        I'm also a{" "}
         <span className="font-semibold text-gray-800">
-          Python, Artificial Intelligence (AI), and Machine Learning (ML)
+          Machine Learning Developer
         </span>
-        , with the goal of integrating intelligent features into future
-        projects. I'm driven by solving real-world challenges, continuously
-        learning, and building impactful solutions that blend performance with
-        great user experience.
+        , building intelligent systems such as Somali speech transcription,
+        NLP pipelines, and custom AI models. I'm driven by solving real-world
+        challenges, continuously learning, and building impactful solutions that
+        blend performance with great user experience.
       </p>
     </div>
   );
@@ -188,10 +192,10 @@ const AboutPage = () => {
           <div className="mt-8 flex flex-wrap gap-3">
             {[
               "Full-Stack Development",
+              "Machine Learning & AI",
               "UI/UX Design",
               "Problem Solving",
               "Continuous Learning",
-              "AI/ML Enthusiast",
             ].map((skill) => (
               <span
                 key={skill}
