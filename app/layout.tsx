@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Kooshin",
   description:
-    "Developer & Designer specializing in intuitive interfaces and impactful web/mobile solutions.",
+    "Developer & Machine Learning Engineer specializing in intuitive interfaces, AI solutions, and impactful web/mobile products.",
   keywords: [
     "Software Developer",
     "UI/UX Designer",
