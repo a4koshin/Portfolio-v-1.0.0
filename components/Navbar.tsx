@@ -1,82 +1,88 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { HiOutlineMenuAlt4, HiOutlineMinus } from "react-icons/hi";
+import { HiOutlineMenuAlt4 } from "react-icons/hi";
 import { navigation } from "../constant/data";
 import Image from "next/image";
 
+const navLinkClass = (isActive: boolean) =>
+  [
+    "px-3 sm:px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-300 whitespace-nowrap",
+    isActive
+      ? "text-[#017BFF] underline underline-offset-8 decoration-2 decoration-[#017BFF]"
+      : "text-gray-700 hover:text-[#017BFF]",
+  ].join(" ");
+
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const menuRef = useRef<HTMLDivElement | null>(null);
   const pathname = usePathname();
 
   const toggleMenuHandler = () => setIsOpen(!isOpen);
 
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
-      if (menuRef.current && !menuRef.current.contains(event.target as Node)) {
-        setIsOpen(false);
-      }
-    };
-
-    if (isOpen) document.addEventListener("mousedown", handleClickOutside);
-
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, [isOpen]);
-
   return (
-    <div className="fixed top-4 left-0 right-0 z-50 flex justify-center pointer-events-none">
-      <nav className="pointer-events-auto flex justify-between items-center w-auto backdrop-blur-sm border border-gray-200/80 rounded-full px-6 py-2 shadow-lg shadow-blue-500/5 hover:shadow-blue-500/10 transition-all duration-300">
-        <div className="flex items-center gap-8">
-          <Link href="/" className="flex items-center group">
-            <Image
-              src="/logo.svg"
-              height={80}
-              width={80}
-              alt="Logo"
-              className="w-9 h-9 transition-transform duration-300 group-hover:scale-110"
-            />
-          </Link>
+    <div className="fixed top-4 left-0 right-0 z-50 flex justify-center px-3 sm:px-5 pointer-events-none">
+      {isOpen && (
+        <button
+          type="button"
+          className="fixed inset-0 pointer-events-auto cursor-default"
+          onClick={() => setIsOpen(false)}
+          aria-label="Close navigation"
+        />
+      )}
 
+      <nav className="relative z-20 pointer-events-auto flex items-center w-auto max-w-full backdrop-blur-sm border border-gray-200/80 rounded-full px-5 sm:px-7 py-2.5 transition-all duration-300">
+        <Link href="/" className="flex items-center group shrink-0">
+          <Image
+            src="/logo.svg"
+            height={80}
+            width={80}
+            alt="Logo"
+            className="w-9 h-9 transition-transform duration-300 group-hover:scale-110"
+          />
+        </Link>
+
+        {!isOpen && (
           <button
-            className="transition-all duration-300 hover:scale-105"
+            className="ml-7 sm:ml-8 shrink-0 transition-all duration-300"
             onClick={toggleMenuHandler}
+            aria-expanded={isOpen}
+            aria-label="Open navigation"
           >
-            {isOpen ? (
-              <HiOutlineMinus className="size-8 text-blue-500 bg-blue-300/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm" />
-            ) : (
-              <HiOutlineMenuAlt4 className="size-8 text-blue-500 bg-blue-300/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5 shadow-sm" />
-            )}
+            <HiOutlineMenuAlt4 className="size-8 text-blue-500 bg-blue-300/20 backdrop-blur-sm border border-gray-200/60 rounded-lg p-1.5" />
           </button>
-        </div>
-
-        {isOpen && (
-          <div
-            ref={menuRef}
-            className="absolute top-14 right-0 mt-2 w-40 py-3 bg-white/95 backdrop-blur-xl border border-gray-200/60 shadow-2xl shadow-blue-500/10 rounded-2xl animate-in fade-in-50 slide-in-from-top-2 duration-200"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {navigation.map((item) => {
-              const isActive = pathname === item.href;
-              return (
-                <Link
-                  key={item.id}
-                  href={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`block px-6 py-3 mx-2 text-sm font-medium rounded-lg transition-all duration-300 ${
-                    isActive
-                      ? "bg-gradient-to-r from-[#007bff] to-blue-600 text-white shadow-lg shadow-blue-500/25"
-                      : "text-gray-700 hover:text-[#007bff] hover:bg-blue-50/80 hover:scale-105"
-                  }`}
-                >
-                  {item.name}
-                </Link>
-              );
-            })}
-          </div>
         )}
+
+        <div
+          className={`grid transition-[grid-template-columns] duration-300 ease-out ${
+            isOpen ? "grid-cols-[1fr]" : "grid-cols-[0fr]"
+          }`}
+        >
+          <div className="overflow-hidden min-w-0">
+            <div
+              className={`flex items-center gap-1 sm:gap-2 transition-all duration-300 ease-out ${
+                isOpen
+                  ? "ml-7 sm:ml-8 opacity-100 translate-x-0"
+                  : "opacity-0 -translate-x-4 pointer-events-none"
+              }`}
+            >
+              {navigation.map((item) => {
+                const isActive = pathname === item.href;
+                return (
+                  <Link
+                    key={item.id}
+                    href={item.href}
+                    onClick={() => setIsOpen(false)}
+                    className={navLinkClass(isActive)}
+                  >
+                    {item.name}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </div>
       </nav>
     </div>
   );
