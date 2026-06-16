@@ -40,6 +40,15 @@ export interface Project {
 // Project Stack
 export const projectStack: Project[] = [
   {
+    id: 4,
+    name: "Transcription Somali AI",
+    img: "/transcriptionai.png",
+    description:
+      "An AI-powered speech-to-text platform built for the Somali language, enabling accurate audio transcription, easy file uploads, and a clean interface for converting spoken Somali into readable text.",
+    link: "#",
+    icons: [SiPython, RiReactjsLine, RiTailwindCssFill, RiNodejsLine],
+  },
+  {
     id: 0,
     name: "Immigrant Forum of Ostfold",
     img: "/innvandrer.png",
@@ -87,7 +96,7 @@ export const projectStack: Project[] = [
     img: "/orphancare.png",
     description:
       "A modern charity web platform designed to support orphaned children by showcasing initiatives, enabling donations, and increasing awareness. The system includes a responsive UI, dynamic content management, and seamless user experience to connect donors with impactful causes.",
-    link: "https://orphan-care.vercel.app/",
+    link: "https://www.orphancare.net/",
     icons: [
       SiFigma,
       RiReactjsLine,
