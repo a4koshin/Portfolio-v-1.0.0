@@ -118,17 +118,23 @@ const ServicesSection: React.FC = () => {
                         </p>
                       </div>
                     ) : service.image ? (
-                      <div className="relative w-full aspect-video rounded-xl md:rounded-2xl overflow-hidden border border-white/20 bg-white">
+                      <div
+                        className={`relative rounded-xl md:rounded-2xl overflow-hidden border border-white/20 bg-white ${
+                          service.imageSize === "compact"
+                            ? "mx-auto w-full max-w-[240px] sm:max-w-[300px] md:max-w-[340px] aspect-[4/5]"
+                            : `w-full ${service.imageAspect ?? "aspect-video"}`
+                        }`}
+                      >
                         <Image
                           src={service.image}
                           alt={service.imageAlt}
                           fill
                           className={
-                            service.image.includes("transcriptionai")
-                              ? "object-contain p-3"
+                            service.imageFit === "contain"
+                              ? "object-contain p-2 sm:p-3"
                               : "object-cover object-top"
                           }
-                          sizes="(max-width: 768px) 100vw, 80vw"
+                          sizes="(max-width: 640px) 240px, 340px"
                         />
                       </div>
                     ) : null}
