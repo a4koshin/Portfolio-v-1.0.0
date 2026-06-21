@@ -7,6 +7,9 @@ export interface Service {
   image?: string;
   imageAlt: string;
   comingSoon?: boolean;
+  imageFit?: "cover" | "contain";
+  imageAspect?: string;
+  imageSize?: "compact" | "default";
 }
 
 export const services: Service[] = [
@@ -21,9 +24,11 @@ export const services: Service[] = [
       "Custom App Themes",
     ],
     description:
-      "Cross-platform and mobile application experiences are currently under development. New applications are being built and will launch soon — stay tuned for upcoming releases.",
-    imageAlt: "Applications under development",
-    comingSoon: true,
+      "Cross-platform application design and development — including Drxaadle, with polished interfaces, smooth interactions, and user-centered experiences. More applications are under development and launching soon.",
+    image: "/drxaadle.png",
+    imageAlt: "Drxaadle application design",
+    imageFit: "contain",
+    imageSize: "compact",
   },
   {
     id: 2,
@@ -84,5 +89,7 @@ export const services: Service[] = [
       "Intelligent solutions powered by machine learning — including Somali speech transcription, NLP pipelines, and custom AI models that solve real-world problems with accuracy and scalability.",
     image: "/transcriptionai.png",
     imageAlt: "Transcription Somali AI project",
+    imageFit: "contain",
+    imageAspect: "aspect-video",
   },
 ];
