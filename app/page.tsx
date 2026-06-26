@@ -2,8 +2,7 @@
 import Image from "next/image";
 import React, { useState } from "react";
 import Link from "next/link";
-import ProjectCard from "@/components/ProjectCard";
-import { projectStack } from "@/constant/techStacks";
+import ProjectsSection from "@/components/ProjectsSection";
 import ServicesSection from "@/components/ServicesSection";
 import AboutSection from "@/components/AboutSection";
 
@@ -132,7 +131,7 @@ export default function Home() {
         <ServicesSection />
 
         {/* Projects */}
-        <div className="mb-32">
+        <div id="projects" className="mb-32 scroll-mt-24">
           {/* Minimal Header */}
           <div className="text-center mb-16">
             <div className="inline-flex flex-col items-center gap-1">
@@ -143,11 +142,7 @@ export default function Home() {
           </div>
 
           {/* Projects Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
-            {projectStack.map((project) => (
-              <ProjectCard key={project.id} project={project} />
-            ))}
-          </div>
+          <ProjectsSection />
 
           {/* View More Button */}
           <div className="text-center mt-12">
