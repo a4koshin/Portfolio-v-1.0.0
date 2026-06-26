@@ -1,7 +1,6 @@
 "use client";
 import React from "react";
-import { projectStack } from "@/constant/techStacks";
-import ProjectCard from "@/components/ProjectCard";
+import ProjectsSection from "@/components/ProjectsSection";
 
 const ProjectsPage = () => {
   return (
@@ -32,10 +31,8 @@ const ProjectsPage = () => {
       </div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center mb-16">
-        {projectStack.map((project) => (
-          <ProjectCard key={project.id} project={project} />
-        ))}
+      <div id="projects" className="scroll-mt-24">
+        <ProjectsSection />
       </div>
     </div>
   );
