@@ -35,7 +35,14 @@ export interface Project {
   description: string;
   link: string;
   icons: React.ComponentType[];
+  category: "applications" | "systems" | "websites";
 }
+
+export const projectCategories = [
+  { key: "applications" as const, title: "Mobile Applications" },
+  { key: "systems" as const, title: "Systems" },
+  { key: "websites" as const, title: "Websites" },
+];
 
 // Project Stack
 export const projectStack: Project[] = [
@@ -47,6 +54,7 @@ export const projectStack: Project[] = [
       "An AI-powered speech-to-text platform built for the Somali language, enabling accurate audio transcription, easy file uploads, and a clean interface for converting spoken Somali into readable text.",
     link: "#",
     icons: [SiPython, RiReactjsLine, RiTailwindCssFill, RiNodejsLine],
+    category: "applications",
   },
   {
     id: 0,
@@ -63,6 +71,24 @@ export const projectStack: Project[] = [
       SiMongodb,
       SiExpress,
     ],
+    category: "systems",
+  },
+  {
+    id: 2,
+    name: "Orphan Care",
+    img: "/orphancare.png",
+    description:
+      "A modern charity web platform designed to support orphaned children by showcasing initiatives, enabling donations, and increasing awareness. The system includes a responsive UI, dynamic content management, and seamless user experience to connect donors with impactful causes.",
+    link: "https://www.orphancare.net/",
+    icons: [
+      SiFigma,
+      RiReactjsLine,
+      RiTailwindCssFill,
+      RiNodejsLine,
+      SiMongodb,
+      SiExpress,
+    ],
+    category: "websites",
   },
   {
     id: 3,
@@ -79,31 +105,16 @@ export const projectStack: Project[] = [
       SiMongodb,
       SiExpress,
     ],
+    category: "websites",
   },
   {
     id: 1,
     name: "Caalami Group",
-    img: "/caalamiWeb.jpg", // directly from public folder
+    img: "/caalamiWeb.jpg",
     description:
       "A comprehensive web application for managing and showcasing the activities of Caalami Group.",
     link: "https://caalamigroup.com/",
     icons: [SiFigma, RiReactjsLine, RiTailwindCssFill, RiSupabaseFill],
-  },
-
-  {
-    id: 2,
-    name: "Orphan Care",
-    img: "/orphancare.png",
-    description:
-      "A modern charity web platform designed to support orphaned children by showcasing initiatives, enabling donations, and increasing awareness. The system includes a responsive UI, dynamic content management, and seamless user experience to connect donors with impactful causes.",
-    link: "https://www.orphancare.net/",
-    icons: [
-      SiFigma,
-      RiReactjsLine,
-      RiTailwindCssFill,
-      RiNodejsLine,
-      SiMongodb,
-      SiExpress,
-    ],
+    category: "websites",
   },
 ];
