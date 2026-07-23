@@ -2,7 +2,7 @@
 
 ![Portfolio Screenshot](./public/portfolio-screenshot.png)
 
-> Developer & Designer specializing in intuitive interfaces and impactful web/mobile solutions.
+> Full-Stack & Machine Learning Developer specializing in scalable web applications and AI-powered solutions.
 
 ---
 
