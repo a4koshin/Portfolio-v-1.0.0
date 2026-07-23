@@ -36,8 +36,8 @@ export default function Home() {
             </h1>
 
             <h2 className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed">
-              Full-Stack Developer, Machine Learning Developer & UI/UX Designer
-              crafting modern, scalable web experiences
+              Full-Stack Developer & Machine Learning Developer crafting modern,
+              scalable web experiences
             </h2>
           </div>
           <div className="z-10 inline-block relative">
@@ -75,8 +75,7 @@ export default function Home() {
             <div className="relative z-10">
               <p className="text-lg md:text-xl text-gray-800 font-medium leading-relaxed tracking-wide text-center md:text-left">
                 <span className="bg-gradient-to-r from-[#007bff] to-blue-600 bg-clip-text text-transparent font-semibold">
-                  Full-Stack Developer, Machine Learning Developer & UI/UX
-                  Designer
+                  Full-Stack Developer & Machine Learning Developer
                 </span>{" "}
                 <br className="hidden md:block" />
                 <span className="text-gray-700">
