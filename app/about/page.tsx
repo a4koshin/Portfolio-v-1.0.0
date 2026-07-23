@@ -18,7 +18,6 @@ const AboutPage = () => {
         <span className="font-semibold text-[#007bff]">
           Machine Learning Developer
         </span>
-        , and <span className="font-semibold text-[#007bff]">UI/UX Designer</span>
         , currently in my 3rd year of Computer Science studies at Jamhuriyo
         University of Science and Technology (Expected Graduation: 2026). I
         specialize in developing modern, scalable, and user-focused applications
@@ -35,23 +34,12 @@ const AboutPage = () => {
       </p>
 
       <p>
-        In addition to development, I'm deeply passionate about{" "}
-        <span className="font-semibold text-gray-800">UI/UX design</span>,
-        crafting intuitive, clean, and engaging interfaces with tools like{" "}
-        <span className="font-semibold text-gray-800">
-          Figma, Adobe Creative Suite, and Tailwind CSS
-        </span>
-        . My ability to work across both design and development allows me to
-        turn concepts into seamless, visually appealing digital solutions.
-      </p>
-
-      <p>
-        I'm also a{" "}
+        As a{" "}
         <span className="font-semibold text-gray-800">
           Machine Learning Developer
         </span>
-        , building intelligent systems such as Somali speech transcription,
-        NLP pipelines, and custom AI models. I'm driven by solving real-world
+        , I build intelligent systems such as Somali speech transcription, NLP
+        pipelines, and custom AI models. I&apos;m driven by solving real-world
         challenges, continuously learning, and building impactful solutions that
         blend performance with great user experience.
       </p>
@@ -193,7 +181,6 @@ const AboutPage = () => {
             {[
               "Full-Stack Development",
               "Machine Learning & AI",
-              "UI/UX Design",
               "Problem Solving",
               "Continuous Learning",
             ].map((skill) => (
