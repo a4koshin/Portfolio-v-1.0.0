@@ -25,7 +25,7 @@ const skills = [
   "Python",
   "Machine Learning",
   "Spring Boot",
-  "Figma",
+  "Problem Solving",
 ];
 
 const AboutSection: React.FC = () => {
@@ -43,7 +43,7 @@ const AboutSection: React.FC = () => {
         </h2>
         <p className="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
           A Full-Stack and Machine Learning developer who cares about clean
-          code, thoughtful design, and building products people actually enjoy
+          code, solid architecture, and building products people actually enjoy
           using.
         </p>
       </div>
@@ -79,9 +79,9 @@ const AboutSection: React.FC = () => {
               <span className="font-semibold text-gray-900">
                 Abdirahman Kooshin
               </span>
-              , a Full-Stack Developer, Machine Learning Developer, and UI/UX
-              Designer in my 3rd year of Computer Science at Jamhuriyo
-              University of Science and Technology.
+              , a Full-Stack Developer and Machine Learning Developer in my 3rd
+              year of Computer Science at Jamhuriyo University of Science and
+              Technology.
             </p>
 
             <p className="text-gray-600 text-base md:text-lg leading-relaxed">
