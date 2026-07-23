@@ -24,9 +24,8 @@ const ProjectsPage = () => {
         {/* Enhanced Description */}
         <p className="text-gray-600 text-base sm:text-lg leading-relaxed max-w-4xl">
           Here are some of my projects that showcase my skills in web
-          development and design. Each project reflects my commitment to
-          creating efficient, user-friendly, and visually appealing
-          applications.
+          development and machine learning. Each project reflects my commitment
+          to creating efficient, scalable, and user-friendly applications.
         </p>
       </div>
 
