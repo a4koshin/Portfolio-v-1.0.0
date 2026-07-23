@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "Developer & Machine Learning Engineer specializing in intuitive interfaces, AI solutions, and impactful web/mobile products.",
   keywords: [
     "Software Developer",
-    "UI/UX Designer",
+    "Machine Learning Developer",
     "React",
     "Next.js",
     "Web Developer",
