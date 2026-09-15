@@ -71,9 +71,9 @@ export const services: Service[] = [
       "Admin Dashboards",
     ],
     description:
-      "E-commerce applications are currently under development and will launch soon — complete online stores with secure checkout, product management, and scalable admin tools.",
-    imageAlt: "E-commerce platform coming soon",
-    comingSoon: true,
+      "Complete online stores with secure checkout, product catalogs, and scalable admin tools — including Somcity, an e-commerce website for selling products and health supplements.",
+    image: "/somcity-web.png",
+    imageAlt: "Somcity e-commerce website",
   },
   {
     id: 5,
