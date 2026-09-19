@@ -1,6 +1,8 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
+import { easeApple, Reveal, Stagger, StaggerItem } from "@/components/motion";
 
 const AboutPage = () => {
   const [selectedTab, setSelectedTab] = useState<"Profile" | "Education">(
@@ -107,26 +109,35 @@ const AboutPage = () => {
   return (
     <div className="mx-auto max-w-7xl px-8 py-16">
       {/* Enhanced Header */}
-      <div className="text-center md:text-start mb-16">
-        <div className="text-start mb-16">
+      <Stagger className="text-center md:text-start mb-16" amount={0}>
+        <StaggerItem className="text-start mb-16">
           <div className="inline-flex flex-col items-center gap-1">
             <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
               About Me
             </span>
           </div>
-        </div>
+        </StaggerItem>
 
-        <h1 className="text-2xl md:text-4xl font-bold text-gray-900 mb-4">
-          My Journey & Background
-        </h1>
-        <p className="text-gray-600 max-w-2xl text-lg">
-          Learn more about my professional path and educational background
-        </p>
-      </div>
+        <StaggerItem>
+          <h1 className="text-2xl md:text-4xl font-bold text-gray-900 mb-4">
+            My Journey & Background
+          </h1>
+        </StaggerItem>
+        <StaggerItem>
+          <p className="text-gray-600 max-w-2xl text-lg">
+            Learn more about my professional path and educational background
+          </p>
+        </StaggerItem>
+      </Stagger>
 
       <div className="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
         {/* Enhanced Image */}
-        <div className="flex-1 max-w-md mx-auto lg:mx-0">
+        <Reveal
+          className="flex-1 max-w-md mx-auto lg:mx-0"
+          direction="right"
+          scaleFrom={0.94}
+          amount={0.1}
+        >
           <div className="relative group">
             <Image
               src="/Kooshin.jpeg"
@@ -137,10 +148,10 @@ const AboutPage = () => {
               priority
             />
           </div>
-        </div>
+        </Reveal>
 
         {/* Enhanced Content */}
-        <div className="flex-1 max-w-2xl">
+        <Reveal className="flex-1 max-w-2xl" direction="left" amount={0.1}>
           {/* Enhanced Tab Navigation */}
           <div className="flex gap-8 mb-8 border-b border-gray-200">
             <button
@@ -153,7 +164,11 @@ const AboutPage = () => {
             >
               Professional Profile
               {selectedTab === "Profile" && (
-                <div className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full"></div>
+                <motion.div
+                  layoutId="about-tab-indicator"
+                  className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full"
+                  transition={{ duration: 0.5, ease: easeApple }}
+                />
               )}
             </button>
             <button
@@ -166,33 +181,49 @@ const AboutPage = () => {
             >
               Education
               {selectedTab === "Education" && (
-                <div className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full"></div>
+                <motion.div
+                  layoutId="about-tab-indicator"
+                  className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full"
+                  transition={{ duration: 0.5, ease: easeApple }}
+                />
               )}
             </button>
           </div>
 
           {/* Tab Content */}
           <div className="min-h-[400px] cursor-pointer">
-            {selectedTab === "Profile" ? ProfileContent : EducationContent}
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={selectedTab}
+                initial={{ opacity: 0, y: 16, filter: "blur(8px)" }}
+                animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                exit={{ opacity: 0, y: -12, filter: "blur(8px)" }}
+                transition={{ duration: 0.45, ease: easeApple }}
+              >
+                {selectedTab === "Profile" ? ProfileContent : EducationContent}
+              </motion.div>
+            </AnimatePresence>
           </div>
 
           {/* Optional Skills Tags */}
-          <div className="mt-8 flex flex-wrap gap-3">
+          <Stagger className="mt-8 flex flex-wrap gap-3" gap={0.07}>
             {[
               "Full-Stack Development",
               "Machine Learning & AI",
               "Problem Solving",
               "Continuous Learning",
             ].map((skill) => (
-              <span
+              <StaggerItem
                 key={skill}
+                as="span"
+                distance={16}
                 className="px-4 py-2 hover:bg-blue-50 text-[#007bff] text-sm font-medium rounded-full hover:border hoverborder-blue-100"
               >
                 {skill}
-              </span>
+              </StaggerItem>
             ))}
-          </div>
-        </div>
+          </Stagger>
+        </Reveal>
       </div>
     </div>
   );
