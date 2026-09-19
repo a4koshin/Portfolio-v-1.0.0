@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, FormEvent } from "react";
+import { Reveal, Stagger, StaggerItem } from "@/components/motion";
 
 const Contact = () => {
   const [name, setName] = useState<string>("");
@@ -49,27 +50,31 @@ const Contact = () => {
   return (
     <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
       {/* Enhanced Header Section */}
-      <div className="text-center mb-12 sm:mb-16">
-        <div className="text-center mb-16">
+      <Stagger className="text-center mb-12 sm:mb-16" amount={0}>
+        <StaggerItem className="text-center mb-16">
           <div className="inline-flex flex-col items-center gap-1">
             <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
               Get in touch
             </span>
           </div>
-        </div>
+        </StaggerItem>
 
-        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
-          Let's Start a Conversation
-        </h1>
-        <p className="text-gray-600 text-base sm:text-lg mx-auto max-w-xs sm:max-w-sm md:max-w-md leading-relaxed px-2 sm:px-0">
-          I'm always excited to take on new challenges and collaborate on
-          innovative projects. Reach out via WhatsApp—let's create something
-          amazing together!
-        </p>
-      </div>
+        <StaggerItem>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
+            Let's Start a Conversation
+          </h1>
+        </StaggerItem>
+        <StaggerItem>
+          <p className="text-gray-600 text-base sm:text-lg mx-auto max-w-xs sm:max-w-sm md:max-w-md leading-relaxed px-2 sm:px-0">
+            I'm always excited to take on new challenges and collaborate on
+            innovative projects. Reach out via WhatsApp—let's create something
+            amazing together!
+          </p>
+        </StaggerItem>
+      </Stagger>
 
       {/* Form Section */}
-      <div className="flex justify-center items-center">
+      <Reveal className="flex justify-center items-center" amount={0.1}>
         <form onSubmit={handleMessage} className="space-y-6 w-full max-w-2xl">
           {error && (
             <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm sm:text-base">
@@ -164,7 +169,7 @@ const Contact = () => {
             </button>
           </div>
         </form>
-      </div>
+      </Reveal>
     </div>
   );
 };
