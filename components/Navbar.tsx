@@ -4,8 +4,10 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { HiOutlineMenuAlt4 } from "react-icons/hi";
+import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { navigation } from "../constant/data";
 import Image from "next/image";
+import { easeApple } from "@/components/motion";
 
 const navLinkClass = (isActive: boolean) =>
   [
@@ -17,7 +19,13 @@ const navLinkClass = (isActive: boolean) =>
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
+  const { scrollY } = useScroll();
+
+  useMotionValueEvent(scrollY, "change", (latest) => {
+    setIsScrolled(latest > 24);
+  });
 
   const toggleMenuHandler = () => setIsOpen(!isOpen);
 
@@ -32,15 +40,31 @@ const Navbar: React.FC = () => {
         />
       )}
 
-      <nav className="relative z-20 pointer-events-auto flex items-center w-auto max-w-full backdrop-blur-sm border border-gray-200/80 rounded-full px-5 sm:px-7 py-2.5 transition-all duration-300">
+      <motion.nav
+        className={`relative z-20 pointer-events-auto flex items-center w-auto max-w-full border rounded-full px-5 sm:px-7 transition-colors duration-500 ${
+          isScrolled
+            ? "backdrop-blur-xl bg-white/70 border-gray-200/80 shadow-lg shadow-gray-900/5"
+            : "backdrop-blur-sm bg-transparent border-gray-200/80"
+        }`}
+        initial={{ y: -80, opacity: 0 }}
+        animate={{
+          y: 0,
+          opacity: 1,
+          paddingTop: isScrolled ? 6 : 10,
+          paddingBottom: isScrolled ? 6 : 10,
+        }}
+        transition={{ duration: 0.8, ease: easeApple }}
+      >
         <Link href="/" className="flex items-center group shrink-0">
-          <Image
-            src="/logo.svg"
-            height={80}
-            width={80}
-            alt="Logo"
-            className="w-9 h-9 transition-transform duration-300 group-hover:scale-110"
-          />
+          <motion.div animate={{ scale: isScrolled ? 0.88 : 1 }} transition={{ duration: 0.5, ease: easeApple }}>
+            <Image
+              src="/logo.svg"
+              height={80}
+              width={80}
+              alt="Logo"
+              className="w-9 h-9 transition-transform duration-300 group-hover:scale-110"
+            />
+          </motion.div>
         </Link>
 
         {!isOpen && (
@@ -83,7 +107,7 @@ const Navbar: React.FC = () => {
             </div>
           </div>
         </div>
-      </nav>
+      </motion.nav>
     </div>
   );
 };
