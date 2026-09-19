@@ -1,8 +1,19 @@
 @import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+}
 
 html,
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
+  background-color: #ffffff;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: auto;
 }
 
 @keyframes marquee-scroll {
@@ -20,4 +31,22 @@ body {
 
 .marquee-track:hover {
   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
