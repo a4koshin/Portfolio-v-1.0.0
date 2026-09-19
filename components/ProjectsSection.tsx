@@ -1,11 +1,13 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { motion } from "framer-motion";
 import ProjectCard from "@/components/ProjectCard";
 import {
   projectCategories,
   projectStack,
 } from "@/constant/techStacks";
+import { easeApple, Stagger, StaggerItem } from "@/components/motion";
 
 type ProjectCategory = (typeof projectCategories)[number]["key"];
 
@@ -64,18 +66,29 @@ const ProjectsSection: React.FC = () => {
             >
               {category.title}
               {isActive && (
-                <div className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full" />
+                <motion.div
+                  layoutId="project-tab-indicator"
+                  className="absolute bottom-0 left-0 w-full h-0.5 bg-[#007bff] rounded-full"
+                  transition={{ duration: 0.5, ease: easeApple }}
+                />
               )}
             </button>
           );
         })}
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
+      <Stagger
+        key={activeCategory}
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center"
+        gap={0.08}
+        amount={0.05}
+      >
         {activeProjects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+          <StaggerItem key={project.id} className="w-full h-full" distance={32}>
+            <ProjectCard project={project} />
+          </StaggerItem>
         ))}
-      </div>
+      </Stagger>
     </div>
   );
 };
