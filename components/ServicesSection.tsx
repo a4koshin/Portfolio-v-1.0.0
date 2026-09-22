@@ -3,16 +3,8 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatePresence, motion } from "framer-motion";
 import { services } from "@/constant/services";
 import { HiOutlineArrowUpRight, HiXMark } from "react-icons/hi2";
-import {
-  easeApple,
-  Reveal,
-  ScrollText,
-  Stagger,
-  StaggerItem,
-} from "@/components/motion";
 
 const ServicesSection: React.FC = () => {
   const [expandedId, setExpandedId] = useState<number | null>(null);
@@ -24,32 +16,29 @@ const ServicesSection: React.FC = () => {
   return (
     <section id="services" className="mb-32">
       {/* Header — matches Tech Stack / About sections */}
-      <Stagger className="text-center mb-16">
-        <StaggerItem className="inline-flex flex-col items-center gap-1 mb-4">
+      <div className="text-center mb-16">
+        <div className="inline-flex flex-col items-center gap-1 mb-4">
           <span className="text-blue-500 tracking-[0.3em] text-xs font-semibold px-2">
             My Specialization
           </span>
-        </StaggerItem>
-        <StaggerItem>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            <span className="text-[#007bff]">Services</span> I Provide
-          </h2>
-        </StaggerItem>
-        <ScrollText className="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
+        </div>
+        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          <span className="text-[#007bff]">Services</span> I Provide
+        </h2>
+        <p className="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
           I help brands and businesses build digital products that look great,
           work flawlessly, and deliver real value to users.
-        </ScrollText>
-      </Stagger>
+        </p>
+      </div>
 
       {/* Accordion */}
-      <Stagger className="flex flex-col gap-3 max-w-5xl mx-auto" gap={0.08}>
+      <div className="flex flex-col gap-3 max-w-5xl mx-auto">
         {services.map((service) => {
           const isExpanded = expandedId === service.id;
 
           return (
-            <StaggerItem
+            <div
               key={service.id}
-              distance={28}
               className={`rounded-2xl md:rounded-3xl transition-all duration-300 ease-in-out overflow-hidden border ${
                 isExpanded
                   ? "bg-gradient-to-br from-[#007bff] to-blue-600 border-[#007bff]/30 shadow-lg shadow-blue-500/20"
@@ -79,46 +68,28 @@ const ServicesSection: React.FC = () => {
                   </span>
                 </div>
 
-                <motion.span
-                  className={`shrink-0 flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-full transition-colors duration-300 ${
+                <span
+                  className={`shrink-0 flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-full transition-all duration-300 ${
                     isExpanded
                       ? "bg-white text-[#007bff]"
                       : "bg-white text-[#007bff] border border-gray-200"
                   }`}
-                  animate={{ rotate: isExpanded ? 90 : 0 }}
-                  transition={{ duration: 0.5, ease: easeApple }}
                 >
                   {isExpanded ? (
                     <HiXMark className="w-5 h-5" />
                   ) : (
                     <HiOutlineArrowUpRight className="w-5 h-5" />
                   )}
-                </motion.span>
+                </span>
               </button>
 
-              <AnimatePresence initial={false}>
-                {isExpanded && (
-                  <motion.div
-                    className="overflow-hidden"
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{
-                      height: { duration: 0.6, ease: easeApple },
-                      opacity: { duration: 0.4, ease: easeApple },
-                    }}
-                  >
-                    <motion.div
-                      className="px-5 md:px-8 pb-6 md:pb-8"
-                      initial={{ y: 16, opacity: 0 }}
-                      animate={{ y: 0, opacity: 1 }}
-                      exit={{ y: 8, opacity: 0 }}
-                      transition={{
-                        duration: 0.5,
-                        delay: 0.1,
-                        ease: easeApple,
-                      }}
-                    >
+              <div
+                className={`grid transition-[grid-template-rows] duration-500 ease-in-out ${
+                  isExpanded ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                }`}
+              >
+                <div className="overflow-hidden">
+                  <div className="px-5 md:px-8 pb-6 md:pb-8">
                     <div className="flex flex-wrap gap-2 mb-5">
                       {service.tags.map((tag) => (
                         <span
@@ -167,17 +138,16 @@ const ServicesSection: React.FC = () => {
                         />
                       </div>
                     ) : null}
-                    </motion.div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </StaggerItem>
+                  </div>
+                </div>
+              </div>
+            </div>
           );
         })}
-      </Stagger>
+      </div>
 
       {/* CTA — matches hero / contact buttons */}
-      <Reveal className="flex justify-center mt-12" distance={24}>
+      <div className="flex justify-center mt-12">
         <Link
           href="/contact"
           className="inline-flex items-center gap-0 rounded-xl overflow-hidden shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all duration-300 hover:scale-105 group"
@@ -201,7 +171,7 @@ const ServicesSection: React.FC = () => {
             </svg>
           </span>
         </Link>
-      </Reveal>
+      </div>
     </section>
   );
 };
