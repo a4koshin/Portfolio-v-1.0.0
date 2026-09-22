@@ -3,13 +3,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  Parallax,
-  Reveal,
-  ScrollText,
-  Stagger,
-  StaggerItem,
-} from "@/components/motion";
 
 const highlights = [
   {
@@ -39,32 +32,26 @@ const AboutSection: React.FC = () => {
   return (
     <section className="mb-32">
       {/* Header */}
-      <Stagger className="text-center mb-16">
-        <StaggerItem className="inline-flex flex-col items-center gap-1 mb-4">
+      <div className="text-center mb-16">
+        <div className="inline-flex flex-col items-center gap-1 mb-4">
           <span className="text-blue-500 tracking-[0.3em] text-xs font-semibold px-2">
             About Me
           </span>
-        </StaggerItem>
-        <StaggerItem>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Who <span className="text-[#007bff]">I Am</span>
-          </h2>
-        </StaggerItem>
-        <ScrollText className="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
+        </div>
+        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Who <span className="text-[#007bff]">I Am</span>
+        </h2>
+        <p className="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
           A Full-Stack and Machine Learning developer who cares about clean
           code, solid architecture, and building products people actually enjoy
           using.
-        </ScrollText>
-      </Stagger>
+        </p>
+      </div>
 
       <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center max-w-6xl mx-auto">
         {/* Image */}
-        <Reveal
-          className="relative mx-auto w-full max-w-md lg:max-w-none"
-          direction="right"
-          scaleFrom={0.94}
-        >
-          <Parallax className="relative aspect-[4/5]" distance={36} scaleTo={1.08}>
+        <div className="relative mx-auto w-full max-w-md lg:max-w-none">
+          <div className="relative aspect-[4/5]">
             <Image
               src="/kooshin.png"
               fill
@@ -72,7 +59,7 @@ const AboutSection: React.FC = () => {
               className="object-contain"
               sizes="(max-width: 1024px) 90vw, 50vw"
             />
-          </Parallax>
+          </div>
 
           <div className="absolute -bottom-4 right-4 md:right-6 bg-white border border-gray-200/60 rounded-2xl px-5 py-3">
             <p className="text-[#007bff] font-bold text-lg leading-none">
@@ -82,11 +69,11 @@ const AboutSection: React.FC = () => {
               Expected Graduation
             </p>
           </div>
-        </Reveal>
+        </div>
 
         {/* Content */}
-        <Stagger className="flex flex-col gap-8" gap={0.1}>
-          <StaggerItem className="space-y-5">
+        <div className="flex flex-col gap-8">
+          <div className="space-y-5">
             <p className="text-gray-600 text-base md:text-lg leading-relaxed">
               Hello! I&apos;m{" "}
               <span className="font-semibold text-gray-900">
@@ -114,14 +101,13 @@ const AboutSection: React.FC = () => {
               </span>{" "}
               — turning complex data into practical, user-friendly solutions.
             </p>
-          </StaggerItem>
+          </div>
 
           {/* Highlight cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {highlights.map((item) => (
-              <StaggerItem
+              <div
                 key={item.label}
-                distance={24}
                 className="bg-[#e6f2ff] border border-[#cce5ff] rounded-2xl px-4 py-4 text-center sm:text-left"
               >
                 <p className="text-xs font-semibold text-[#007bff] uppercase tracking-wide mb-1">
@@ -130,26 +116,24 @@ const AboutSection: React.FC = () => {
                 <p className="text-sm font-semibold text-gray-900 leading-snug">
                   {item.value}
                 </p>
-              </StaggerItem>
+              </div>
             ))}
           </div>
 
           {/* Skills */}
           <div className="flex flex-wrap gap-2">
             {skills.map((skill) => (
-              <StaggerItem
+              <span
                 key={skill}
-                as="span"
-                distance={16}
                 className="px-4 py-2 bg-[#e6f2ff] text-[#007bff] text-sm font-medium rounded-full border border-[#cce5ff]"
               >
                 {skill}
-              </StaggerItem>
+              </span>
             ))}
           </div>
 
           {/* CTA */}
-          <StaggerItem className="flex flex-col sm:flex-row gap-3 pt-2">
+          <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <Link
               href="/about"
               className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-[#007bff] to-blue-600 text-white text-sm font-semibold rounded-xl hover:from-blue-600 hover:to-blue-700 transition-all duration-300"
@@ -162,8 +146,8 @@ const AboutSection: React.FC = () => {
             >
               Let&apos;s Work Together
             </Link>
-          </StaggerItem>
-        </Stagger>
+          </div>
+        </div>
       </div>
     </section>
   );
