@@ -1,131 +1,46 @@
 "use client";
 import Image from "next/image";
-import React, { useRef, useState } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import ProjectsSection from "@/components/ProjectsSection";
 import ServicesSection from "@/components/ServicesSection";
 import AboutSection from "@/components/AboutSection";
-import StorySection from "@/components/StorySection";
-import SelectedWork from "@/components/SelectedWork";
-import TechMarquee from "@/components/TechMarquee";
-import { Reveal, ScrollText, Stagger, StaggerItem, easeApple } from "@/components/motion";
 
 export default function Home() {
   const [emailMessage, setEmailMessage] = useState<string>("");
-  const heroRef = useRef<HTMLDivElement>(null);
-  const prefersReducedMotion = useReducedMotion();
-
-  const { scrollYProgress } = useScroll({
-    target: heroRef,
-    offset: ["start start", "end start"],
-  });
-
-  // The copy drifts up and dims while the portrait pushes in slightly slower,
-  // so the hero separates into depth layers as the page scrolls away.
-  const copyY = useTransform(scrollYProgress, [0, 1], [0, -90]);
-  const copyOpacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
-  const portraitY = useTransform(scrollYProgress, [0, 1], [0, -40]);
-  const portraitScale = useTransform(scrollYProgress, [0, 1], [1, 1.1]);
-  const scrollCueOpacity = useTransform(scrollYProgress, [0, 0.18], [1, 0]);
-
-  const heroEntrance = (delay: number) =>
-    prefersReducedMotion
-      ? {}
-      : {
-          initial: { opacity: 0, y: 40, filter: "blur(12px)" },
-          animate: { opacity: 1, y: 0, filter: "blur(0px)" },
-          transition: { duration: 1.1, delay, ease: easeApple },
-        };
-
   return (
     <>
       <div className="mx-auto max-w-7xl px-4">
-        <div
-          ref={heroRef}
-          className="mb-24 relative mx-auto max-w-7xl mt-4 md:mt-16 px-4 flex flex-col justify-center items-center gap-12"
-        >
-          {!prefersReducedMotion && (
-            <motion.div
-              aria-hidden
-              className="pointer-events-none fixed bottom-8 left-1/2 z-30 hidden -translate-x-1/2 md:flex flex-col items-center gap-3"
-              style={{ opacity: scrollCueOpacity }}
-            >
-              <span className="text-[10px] font-medium tracking-[0.32em] uppercase text-gray-400">
-                Scroll
-              </span>
-              <span className="h-10 w-px bg-gradient-to-b from-gray-400 to-transparent" />
-            </motion.div>
-          )}
-          <motion.div
-            className="text-center max-w-2xl mx-auto"
-            style={
-              prefersReducedMotion
-                ? undefined
-                : { y: copyY, opacity: copyOpacity }
-            }
-          >
+        <div className="mb-24 relative mx-auto max-w-7xl mt-4 md:mt-16 px-4 flex flex-col justify-center items-center gap-12">
+          <div className="text-center max-w-2xl mx-auto">
             <h1 className="text-3xl md:text-6xl font-bold text-gray-900 mb-4">
-              <motion.span
-                className="block text-xl md:text-2xl font-light text-gray-600 mb-2"
-                {...heroEntrance(0)}
-              >
+              <span className="block text-xl md:text-2xl font-light text-gray-600 mb-2">
                 Hello, I'm
-              </motion.span>
-              <motion.span className="inline-block" {...heroEntrance(0.12)}>
-                Abdirahman{" "}
-                <span className="relative inline-block text-[#007bff]">
-                  Kooshin
-                  <svg
-                    className="absolute -bottom-1 left-0 w-full h-2"
-                    viewBox="0 0 100 10"
-                    preserveAspectRatio="none"
-                  >
-                    <motion.path
-                      d="M0 5 Q25 0 50 5 T100 5"
-                      fill="transparent"
-                      stroke="#3b82f6"
-                      strokeWidth="4"
-                      initial={
-                        prefersReducedMotion ? undefined : { pathLength: 0 }
-                      }
-                      animate={
-                        prefersReducedMotion ? undefined : { pathLength: 1 }
-                      }
-                      transition={{ duration: 1, delay: 0.8, ease: easeApple }}
-                    />
-                  </svg>
-                </span>
-              </motion.span>
+              </span>
+              Abdirahman{" "}
+              <span className="relative inline-block text-[#007bff]">
+                Kooshin
+                <svg
+                  className="absolute -bottom-1 left-0 w-full h-2"
+                  viewBox="0 0 100 10"
+                  preserveAspectRatio="none"
+                >
+                  <path
+                    d="M0 5 Q25 0 50 5 T100 5"
+                    fill="transparent"
+                    stroke="#3b82f6"
+                    strokeWidth="4"
+                  />
+                </svg>
+              </span>
             </h1>
 
-            <motion.h2
-              className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed"
-              {...heroEntrance(0.24)}
-            >
+            <h2 className="text-lg md:text-xl text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed">
               Full-Stack Developer & Machine Learning Developer crafting modern,
               scalable web experiences
-            </motion.h2>
-          </motion.div>
-          <motion.div
-            className="z-10 inline-block relative"
-            style={
-              prefersReducedMotion
-                ? undefined
-                : { y: portraitY, scale: portraitScale }
-            }
-            initial={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 0, scale: 1.08, filter: "blur(16px)" }
-            }
-            animate={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 1, scale: 1, filter: "blur(0px)" }
-            }
-            transition={{ duration: 1.4, delay: 0.15, ease: easeApple }}
-          >
+            </h2>
+          </div>
+          <div className="z-10 inline-block relative">
             <div className="absolute inset-0 bg-[#007bff] rounded-full -z-10 blur-[90px] opacity-30 transform scale-110"></div>
             <div className="absolute inset-x-10 bottom-4 h-16 md:h-20 bg-gradient-to-b from-transparent to-[#007bff]/20 rounded-full -z-10 blur-2xl"></div>
 
@@ -148,22 +63,9 @@ export default function Home() {
               loading="eager"
               priority
             />
-          </motion.div>
+          </div>
 
-          <motion.div
-            className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group"
-            initial={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 0, x: -60, filter: "blur(12px)" }
-            }
-            animate={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 1, x: 0, filter: "blur(0px)" }
-            }
-            transition={{ duration: 1.1, delay: 0.55, ease: easeApple }}
-          >
+          <div className="w-full max-w-sm md:max-w-md md:absolute md:top-96 md:-left-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group">
             {/* Enhanced animated background elements */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
 
@@ -185,22 +87,9 @@ export default function Home() {
               {/* Enhanced animated underline */}
               <div className="mt-4 w-0 group-hover:w-16 h-0.5 bg-gradient-to-r from-[#007bff] to-blue-400 transition-all duration-500 rounded-full mx-auto md:mx-0 shadow-sm shadow-blue-500/20" />
             </div>
-          </motion.div>
+          </div>
 
-          <motion.div
-            className="w-full max-w-md md:absolute md:top-96 md:-right-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0"
-            initial={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 0, x: 60, filter: "blur(12px)" }
-            }
-            animate={
-              prefersReducedMotion
-                ? undefined
-                : { opacity: 1, x: 0, filter: "blur(0px)" }
-            }
-            transition={{ duration: 1.1, delay: 0.68, ease: easeApple }}
-          >
+          <div className="w-full max-w-md md:absolute md:top-96 md:-right-4 backdrop-blur-xl border border-gray-300/40 rounded-3xl p-6 md:p-8 shadow-2xl shadow-blue-500/5 hover:shadow-blue-500/15 transition-all duration-500 bg-gradient-to-br from-white/30 to-blue-50/40 hover:from-white/40 hover:to-blue-50/50 hover:-translate-y-1 hover:scale-105 group mx-auto md:mx-0">
             {/* Enhanced animated background elements */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#007bff]/10 via-blue-400/5 to-[#007bff]/10 opacity-0 group-hover:opacity-100 transition-all duration-500" />
 
@@ -233,38 +122,29 @@ export default function Home() {
               {/* Enhanced animated underline */}
               <div className="mt-4 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-[#007bff] to-blue-400 transition-all duration-500 rounded-full mx-auto md:mx-0 shadow-sm shadow-blue-500/20" />
             </div>
-          </motion.div>
+          </div>
         </div>
-      </div>
 
-      <StorySection />
-
-      <div className="mx-auto max-w-7xl px-4 pt-24">
-        <TechMarquee />
         <AboutSection />
-      </div>
 
-      <SelectedWork />
-
-      <div className="mx-auto max-w-7xl px-4 pt-32">
         <ServicesSection />
 
         {/* Projects */}
         <div id="projects" className="mb-32 scroll-mt-24">
           {/* Minimal Header */}
-          <Reveal className="text-center mb-16">
+          <div className="text-center mb-16">
             <div className="inline-flex flex-col items-center gap-1">
               <span className="text-blue-500  tracking-[0.3em] text-xs font-semibold px-2">
                 Projects
               </span>
             </div>
-          </Reveal>
+          </div>
 
           {/* Projects Grid */}
           <ProjectsSection />
 
           {/* View More Button */}
-          <Reveal className="text-center mt-12" distance={24}>
+          <div className="text-center mt-12">
             <div className="inline-flex items-center text-gray-500 text-sm">
               Interested in seeing more?
               <Link
@@ -287,39 +167,34 @@ export default function Home() {
                 </svg>
               </Link>
             </div>
-          </Reveal>
+          </div>
         </div>
 
         {/* CTA */}
-        <Reveal
-          className="mb-16 bg-gradient-to-br from-[#007bff] to-blue-600 px-4 py-16 sm:px-6 lg:px-8 rounded-2xl"
-          scaleFrom={0.96}
-          distance={64}
-        >
-          <Stagger className="mx-auto max-w-4xl text-center" gap={0.1}>
+        <div className="mb-16 bg-gradient-to-br from-[#007bff] to-blue-600 px-4 py-16 sm:px-6 lg:px-8 rounded-2xl">
+          <div className="mx-auto max-w-4xl text-center">
             {/* Enhanced Header */}
-            <StaggerItem className="text-center mb-16">
+            <div className="text-center mb-16">
               <div className="inline-flex flex-col items-center gap-1">
                 <span className="text-white   tracking-[0.3em] text-xs font-semibold px-2">
                   Get in touch
                 </span>
               </div>
-            </StaggerItem>
+            </div>
 
             {/* Heading */}
-            <StaggerItem>
-              <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
-                Ready to Start Your Project?
-              </h2>
-            </StaggerItem>
+            <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
+              Ready to Start Your Project?
+            </h2>
 
             {/* Subtext */}
-            <ScrollText className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
-              {`I'm always excited to take on new challenges and collaborate on innovative projects. Let's discuss how we can work together.`}
-            </ScrollText>
+            <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
+              I'm always excited to take on new challenges and collaborate on
+              innovative projects. Let's discuss how we can work together.
+            </p>
 
             {/* Enhanced Input + Button Container */}
-            <StaggerItem className="flex flex-col sm:flex-row justify-center items-stretch gap-4 max-w-lg mx-auto">
+            <div className="flex flex-col sm:flex-row justify-center items-stretch gap-4 max-w-lg mx-auto">
               {/* Input Field */}
               <div className="flex-1">
                 <input
@@ -355,10 +230,10 @@ export default function Home() {
                   />
                 </svg>
               </a>
-            </StaggerItem>
+            </div>
 
             {/* Optional: Additional Contact Info */}
-            <StaggerItem className="mt-8 pt-8 border-t border-white/20">
+            <div className="mt-8 pt-8 border-t border-white/20">
               <p className="text-blue-100 text-sm">
                 Prefer email? Reach me directly at{" "}
                 <a
@@ -368,9 +243,9 @@ export default function Home() {
                   mankajr11@gmail.com
                 </a>
               </p>
-            </StaggerItem>
-          </Stagger>
-        </Reveal>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
