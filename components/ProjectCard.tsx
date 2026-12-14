@@ -2,20 +2,14 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { HiOutlineArrowUpRight } from "react-icons/hi2";
-
-export interface Project {
-  name: string;
-  description: string;
-  link: string;
-  img: string;
-  icons: React.ComponentType<React.SVGProps<SVGSVGElement>>[];
-}
+import type { Project } from "@/constant/techStacks";
 
 interface ProjectCardProps {
   project: Project;
 }
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
+  const detailHref = `/projects/${project.slug}`;
   const displayUrl =
     project.link && project.link !== "#"
       ? project.link.replace(/^https?:\/\//, "").replace(/\/$/, "")
@@ -23,12 +17,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
   return (
     <article className="group w-full h-full flex flex-col bg-white border border-gray-200/60 rounded-2xl overflow-hidden transition-all duration-300 hover:border-gray-300 hover:-translate-y-1">
-      <Link
-        href={project.link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block"
-      >
+      <Link href={detailHref} className="block">
         <div className="bg-white border-b border-gray-200/60 px-4 py-3 flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-[#ff5f57]" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#febc2e]" />
@@ -53,7 +42,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
       <div className="flex flex-col flex-1 p-5 md:p-6 gap-4">
         <div className="flex-1">
           <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 group-hover:text-[#007bff] transition-colors">
-            {project.name}
+            <Link href={detailHref}>{project.name}</Link>
           </h3>
           <p className="text-sm text-gray-600 leading-relaxed line-clamp-3">
             {project.description}
@@ -62,9 +51,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
         <div className="flex justify-end pt-4 border-t border-gray-200/60">
           <Link
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={detailHref}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#007bff] hover:underline"
           >
             View
